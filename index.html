@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f6f7fa">
-<title>羊毛日报 · 2026-12-25</title>
+<title>羊毛日报 · 2026-12-26</title>
 <style>
 :root{
   color-scheme:light;
@@ -194,27 +194,27 @@ html[data-theme=dark] .go{color:#171d3a}
 .fab[hidden]{display:none}
 </style>
 </head>
-<body data-day="2026-12-25">
+<body data-day="2026-12-26">
 <div class="shell">
   <header class="top">
     <a class="brand" href="#top"><span class="logo">🐑</span><strong>羊毛日报</strong></a>
     <div class="top-actions">
-      <span class="top-date">2026-12-25</span>
+      <span class="top-date">2026-12-26</span>
       <button class="mode" id="theme" type="button">☾ 夜间</button>
     </div>
   </header>
 
   <div class="hero" id="top">
-    <div class="eyebrow">24 源聚合 · 本轮更新于 2026-12-25 21:00</div>
+    <div class="eyebrow">24 源聚合 · 本轮更新于 2026-12-26 09:00</div>
     <h1>本轮新增的羊毛，挑最值得写的。</h1>
-    <p><b class="hl-num">本次新增 7 条</b>（另有 17 条在榜续留，标「在榜续留」）。页面默认<b>只显示本轮新增</b>；补抓与在榜续留用上方「范围」切换查看。黄色标签是<b>有门槛</b>（限地区/银行卡/号段/满减），红色是<b>有风险</b>（含推广/概率性）。</p>
+    <p><b class="hl-num">本次新增 27 条</b> · 补抓 3 条（另有 0 条在榜续留，标「在榜续留」）。页面默认<b>只显示本轮新增</b>；补抓与在榜续留用上方「范围」切换查看。黄色标签是<b>有门槛</b>（限地区/银行卡/号段/满减），红色是<b>有风险</b>（含推广/概率性）。</p>
   </div>
 
   <div class="stats">
-    <div class="stat hot"><strong>7</strong><span>本轮新增</span></div>
-    <div class="stat hl"><strong>7</strong><span>本轮可写</span></div>
-    <div class="stat"><strong>0</strong><span>补抓</span></div>
-    <div class="stat"><strong>17</strong><span>在榜续留</span></div>
+    <div class="stat hot"><strong>27</strong><span>本轮新增</span></div>
+    <div class="stat hl"><strong>27</strong><span>本轮可写</span></div>
+    <div class="stat"><strong>3</strong><span>补抓</span></div>
+    <div class="stat"><strong>0</strong><span>在榜续留</span></div>
     <div class="stat"><strong>24/24</strong><span>来源有产出</span></div>
   </div>
 
@@ -227,570 +227,670 @@ html[data-theme=dark] .go{color:#171d3a}
     </label>
     <div class="filters"><span class="fname">范围</span>
       <div class="chips">
-        <button class="chip active" type="button" data-scope="new">本轮新增 7</button>
-        <button class="chip" type="button" data-scope="catchup">补抓 0</button>
-        <button class="chip" type="button" data-scope="keep">在榜续留 17</button>
-        <button class="chip" type="button" data-scope="all">全部 24</button>
+        <button class="chip active" type="button" data-scope="new">本轮新增 27</button>
+        <button class="chip" type="button" data-scope="catchup">补抓 3</button>
+        <button class="chip" type="button" data-scope="keep">在榜续留 0</button>
+        <button class="chip" type="button" data-scope="all">全部 30</button>
       </div>
     </div>
     <div class="filters"><span class="fname">类别</span>
-      <div class="chips"><button class="chip active" type="button" data-cat="all">全部</button><button class="chip" type="button" data-cat="AI 额度">AI 额度 15</button><button class="chip" type="button" data-cat="服务器 VPS">服务器 VPS 3</button><button class="chip" type="button" data-cat="域名建站">域名建站 1</button><button class="chip" type="button" data-cat="生活羊毛">生活羊毛 1</button><button class="chip" type="button" data-cat="其他">其他 4</button></div></div>
+      <div class="chips"><button class="chip active" type="button" data-cat="all">全部</button><button class="chip" type="button" data-cat="AI 额度">AI 额度 16</button><button class="chip" type="button" data-cat="服务器 VPS">服务器 VPS 5</button><button class="chip" type="button" data-cat="域名建站">域名建站 3</button><button class="chip" type="button" data-cat="生活羊毛">生活羊毛 1</button><button class="chip" type="button" data-cat="其他">其他 5</button></div></div>
     <div class="filters"><span class="fname">排序</span>
       <div class="chips">
         <button class="chip active" type="button" data-sort="score">分数优先</button>
         <button class="chip" type="button" data-sort="time">最新发布</button>
       </div>
-      <span class="count" id="count">显示 0 / 24 条</span>
+      <span class="count" id="count">显示 0 / 30 条</span>
     </div>
   </section>
 
   <section class="group" id="pick" data-key="今日优先">
     <div class="group-head"><h2>🔥 今日优先</h2><div class="line"></div>
-      <span class="portion">7 条 · 本轮新增 · 分数 Top 7（≥55 分的只有 2 条） · 同源最多 3 条</span></div>
+      <span class="portion">8 条 · 本轮新增 · 分数 ≥55 · 同源最多 3 条</span></div>
     <div class="cards">
       <article class="card pick-card is-new"
-               data-pid="N7LMRP" data-cat="生活羊毛" data-score="70"
+               data-pid="PHCZWF" data-cat="其他" data-score="75"
                data-new="1" data-scope="new"
-               data-ts="2026-12-25T12:02:46+00:00" data-text="京东金融app搜015646：部分账号有「50元机构福利」券，买5万元抵50元  京东金融app搜015646：部分账号有「50元机构福利」券，买5万元抵50元 京东金融app搜索基金代码 015646（中金中证同业存单aaa指数7天持有发起），进入买入页填写金额后，在「请选择优惠」里可看到「50元机构福利」券，券面标注最高优惠 99 元，有效期如 2026.12.25—12.28（每张券以页... 京东金融app搜015646：部分账号有「50元机构福利」券，买5万元抵50元 京东金融app搜索基金代码 015646（中金中证同业存单aaa指数7天持有发起），进入买入页填写金额后，在「请选择优惠」里可看到「50元机构福利」券，券面标注最高优惠 99 元，有效期如 2026.12.25—12.28（每张券以页... 生活羊毛 即刻·实时羊毛 免费/可领 入口清晰 人人可用 今日新增">
+               data-ts="2026-12-25T16:05:15+00:00" data-text="epic 喜加一：249 元大作《死亡循环》游戏免费领取  it之家 12 月 26 日消息，epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《deathloop》 it之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机 it之家 12 月 26 日消息，epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《deathloop》 it之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机 其他 it之家 免费/可领 永久/长期 入口清晰 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="N7LMRP" title="点击复制帖子编号、标题和链接">#N7LMRP</button><span class="cat-badge">🧧 生活羊毛</span>
+          <button class="card-no" type="button" data-pid="PHCZWF" title="点击复制帖子编号、标题和链接">#PHCZWF</button><span class="cat-badge">📦 其他</span>
           <span class="conf ok">确定</span>
-          <span class="score">70</span>
+          <span class="score">75</span>
         </div>
-        <h3 class="title"><a href="https://jike.info/topic/60603/京东金融app搜015646-部分账号有-50元机构福利-券-买5万元抵50元" target="_blank" rel="noopener">京东金融App搜015646：部分账号有「50元机构福利」券，买5万元抵50元</a></h3>
-        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 12:02）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
-        <p class="desc">京东金融App搜015646：部分账号有「50元机构福利」券，买5万元抵50元 京东金融App搜索基金代码 015646（中金中证同业存单AAA指数7天持有发起），进入买入页填写金额后，在「请选择优惠」里可看到「50元机构福利」券，券面标注最高优惠 99 元，有效期如 2026.12.25—12.28（每张券以页...</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+5 人人可用</i><i class="p">+20 今日新增</i></div>
+        <h3 class="title"><a href="https://www.ithome.com/1/047/763.htm" target="_blank" rel="noopener">Epic 喜加一：249 元大作《死亡循环》游戏免费领取</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 16:05）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">永久/长期</span><span class="tag good">入口清晰</span></div>
+        <p class="desc">IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+10 永久/长期</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
-          <span class="source">即刻·实时羊毛</span>
+          <span class="source">IT之家</span>
           <span class="time">今日</span>
-          <a class="go" href="https://jike.info/topic/60603/京东金融app搜015646-部分账号有-50元机构福利-券-买5万元抵50元" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://jike.info/topic/60603/京东金融app搜015646-部分账号有-50元机构福利-券-买5万元抵50元">https://jike.info/topic/60603/京东金融app搜015646-部分账号有-50元机构福利-券-…</span>
+          <a class="go" href="https://www.ithome.com/1/047/763.htm" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.ithome.com/1/047/763.htm">https://www.ithome.com/1/047/763.htm</span>
         </div>
       </article>
       <article class="card pick-card is-new"
-               data-pid="W3C34A" data-cat="AI 额度" data-score="65"
+               data-pid="NUDB3T" data-cat="其他" data-score="65"
                data-new="1" data-scope="new"
-               data-ts="2026-12-25T16:42:00+08:00" data-text="免费用gpt 6.3 astra ，但数据会用于训练及售卖。  免费用gpt 6.3 astra ，但数据会用于训练及售卖。
-https://free.pirten.com/ https://free.pirten.com
-#ai #白嫖 免费用gpt 6.3 astra ，但数据会用于训练及售卖。
-https://free.pirten.com/ https://free.pirten.com
-#ai #白嫖 ai 额度 tg·sliverkiss 免费/可领 入口清晰 今日新增">
+               data-ts="2026-12-26T00:11:20+00:00" data-text="gog 喜加一：奇幻风格点击冒险游戏《memoria》免费领  it之家 12 月 26 日消息，gog 现已开启奇幻点击冒险游戏《memoria》免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 28 日 22:00 前免费领取，it之家附游戏商品页（ https://www.gog.com/en/game/memoria ）。 《memoria》由 daedalic entertainment 开发，于 2013 年推出，目前在 steam 平台获得「特别好评」评价。游戏以奇幻世界观「the dark eye」为背景 it之家 12 月 26 日消息，gog 现已开启奇幻点击冒险游戏《memoria》免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 28 日 22:00 前免费领取，it之家附游戏商品页（ https://www.gog.com/en/game/memoria ）。 《memoria》由 daedalic entertainment 开发，于 2013 年推出，目前在 steam 平台获得「特别好评」评价。游戏以奇幻世界观「the dark eye」为背景 其他 it之家 免费/可领 入口清晰 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="W3C34A" title="点击复制帖子编号、标题和链接">#W3C34A</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="NUDB3T" title="点击复制帖子编号、标题和链接">#NUDB3T</button><span class="cat-badge">📦 其他</span>
           <span class="conf ok">确定</span>
           <span class="score">65</span>
         </div>
-        <h3 class="title"><a href="https://t.me/sliverkiss_blog/1158" target="_blank" rel="noopener">免费用gpt 6.3 astra ，但数据会用于训练及售卖。</a></h3>
-        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 16:42）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
-        <p class="desc">免费用gpt 6.3 astra ，但数据会用于训练及售卖。
-https://free.pirten.com/ https://free.pirten.com
+        <h3 class="title"><a href="https://www.ithome.com/1/047/779.htm" target="_blank" rel="noopener">GOG 喜加一：奇幻风格点击冒险游戏《Memoria》免费领</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 00:11）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
+        <p class="desc">IT之家 12 月 26 日消息，GOG 现已开启奇幻点击冒险游戏《Memoria》免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 28 日 22:00 前免费领取，IT之家附游戏商品页（ https://www.gog.com/en/game/memoria ）。 《Memoria》由 Daedalic Entertainment 开发，于 2013 年推出，目前在 Steam 平台获得「特别好评」评价。游戏以奇幻世界观「The Dark Eye」为背景</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">IT之家</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://www.ithome.com/1/047/779.htm" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.ithome.com/1/047/779.htm">https://www.ithome.com/1/047/779.htm</span>
+        </div>
+      </article>
+      <article class="card pick-card is-new"
+               data-pid="SFPFV3" data-cat="域名建站" data-score="65"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T17:01:03+00:00" data-text="resend免费域名邮箱申请与使用-每月3000封邮件支持smtp发信  想给网站配一个能直接用域名身份回信的免费邮箱，同时让程序走 smtp 发通知？本文实测 resend 免费域名邮箱全流程：手动配置 cloudflare dns、创建免费收件箱、实测外部来信与原会话域名回复、本机 python 跑通 465 端口 smtp，并核对收发共用每月 3000 封、每日 100 封的真实扣减账单…… the post resend免费域名邮箱申请与使用-每月3000封邮件支持smtp发信 appeared first on 挖站否-挖掘建站的乐趣 . 想给网站配一个能直接用域名身份回信的免费邮箱，同时让程序走 smtp 发通知？本文实测 resend 免费域名邮箱全流程：手动配置 cloudflare dns、创建免费收件箱、实测外部来信与原会话域名回复、本机 python 跑通 465 端口 smtp，并核对收发共用每月 3000 封、每日 100 封的真实扣减账单…… the post resend免费域名邮箱申请与使用-每月3000封邮件支持smtp发信 appeared first on 挖站否-挖掘建站的乐趣 . 域名建站 挖站否 免费/可领 入口清晰 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="SFPFV3" title="点击复制帖子编号、标题和链接">#SFPFV3</button><span class="cat-badge">🌐 域名建站</span>
+          <span class="conf ok">确定</span>
+          <span class="score">65</span>
+        </div>
+        <h3 class="title"><a href="https://wzfou.com/resend-domain-email-smtp/" target="_blank" rel="noopener">Resend免费域名邮箱申请与使用-每月3000封邮件支持SMTP发信</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 17:01）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
+        <p class="desc">想给网站配一个能直接用域名身份回信的免费邮箱，同时让程序走 SMTP 发通知？本文实测 Resend 免费域名邮箱全流程：手动配置 Cloudflare DNS、创建免费收件箱、实测外部来信与原会话域名回复、本机 Python 跑通 465 端口 SMTP，并核对收发共用每月 3000 封、每日 100 封的真实扣减账单…… The post Resend免费域名邮箱申请与使用-每月3000封邮件支持SMTP发信 appeared first on 挖站否-挖掘建站的乐趣 .</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">挖站否</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://wzfou.com/resend-domain-email-smtp/" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://wzfou.com/resend-domain-email-smtp/">https://wzfou.com/resend-domain-email-smtp/</span>
+        </div>
+      </article>
+      <article class="card pick-card is-new"
+               data-pid="32ZQSV" data-cat="其他" data-score="65"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-26T00:17:03+00:00" data-text="steam 喜加一：农场生存游戏《simple farm》下架前免费领  it之家 12 月 26 日消息，独立开发者 charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《simple farm》将于近期从 steam 商店下架，玩家可以在游戏下架前免费领取。it之家附游戏商品页（ https://store.steampowered.com/app/1264900/simple_farm/ ）。 《simple farm》于 2020 年推出，是 charmeager 开发的第一款游戏，发售至今在 steam 平台获得「好评 it之家 12 月 26 日消息，独立开发者 charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《simple farm》将于近期从 steam 商店下架，玩家可以在游戏下架前免费领取。it之家附游戏商品页（ https://store.steampowered.com/app/1264900/simple_farm/ ）。 《simple farm》于 2020 年推出，是 charmeager 开发的第一款游戏，发售至今在 steam 平台获得「好评 其他 it之家 免费/可领 入口清晰 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="32ZQSV" title="点击复制帖子编号、标题和链接">#32ZQSV</button><span class="cat-badge">📦 其他</span>
+          <span class="conf ok">确定</span>
+          <span class="score">65</span>
+        </div>
+        <h3 class="title"><a href="https://www.ithome.com/1/047/781.htm" target="_blank" rel="noopener">Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 00:17）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
+        <p class="desc">IT之家 12 月 26 日消息，独立开发者 Charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《Simple Farm》将于近期从 Steam 商店下架，玩家可以在游戏下架前免费领取。IT之家附游戏商品页（ https://store.steampowered.com/app/1264900/Simple_Farm/ ）。 《Simple Farm》于 2020 年推出，是 Charmeager 开发的第一款游戏，发售至今在 Steam 平台获得「好评</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">IT之家</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://www.ithome.com/1/047/781.htm" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.ithome.com/1/047/781.htm">https://www.ithome.com/1/047/781.htm</span>
+        </div>
+      </article>
+      <article class="card pick-card is-new"
+               data-pid="YYLGFV" data-cat="AI 额度" data-score="65"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T23:31:00+08:00" data-text="sybil提供100+模型免费使用，免扣额度免绑卡，免费期至2027年1月1日。  sybil提供100+模型免费使用，免扣额度免绑卡，免费期至2027年1月1日。
+https://sybil.com/ https://sybil.com
+#ai #白嫖 sybil提供100+模型免费使用，免扣额度免绑卡，免费期至2027年1月1日。
+https://sybil.com/ https://sybil.com
+#ai #白嫖 ai 额度 tg·sliverkiss 免费/可领 入口清晰 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="YYLGFV" title="点击复制帖子编号、标题和链接">#YYLGFV</button><span class="cat-badge">✨ AI 额度</span>
+          <span class="conf ok">确定</span>
+          <span class="score">65</span>
+        </div>
+        <h3 class="title"><a href="https://t.me/sliverkiss_blog/1161" target="_blank" rel="noopener">Sybil提供100+模型免费使用，免扣额度免绑卡，免费期至2027年1月1日。</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 23:31）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
+        <p class="desc">Sybil提供100+模型免费使用，免扣额度免绑卡，免费期至2027年1月1日。
+https://sybil.com/ https://sybil.com
 #ai #白嫖</p>
         <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">TG·Sliverkiss</span>
           <span class="time">今日</span>
-          <a class="go" href="https://t.me/sliverkiss_blog/1158" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://t.me/sliverkiss_blog/1158">https://t.me/sliverkiss_blog/1158</span>
+          <a class="go" href="https://t.me/sliverkiss_blog/1161" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://t.me/sliverkiss_blog/1161">https://t.me/sliverkiss_blog/1161</span>
         </div>
       </article>
       <article class="card pick-card is-new"
-               data-pid="KE5ZCE" data-cat="域名建站" data-score="50"
+               data-pid="VPKW7X" data-cat="AI 额度" data-score="65"
                data-new="1" data-scope="new"
-               data-ts="2026-12-25T12:39:17+00:00" data-text="别把 psl 当作极客勋章：免费域名背后的运营责任  近年来，随着开源管理面板、自动化部署工具以及 ai 编程技术的普及，搭建一个免费子域名分发平台的技术门槛正在不断降低。 与此同时，github 等开源社区中，越来越多的个人开发者开始尝试运营免费公共后缀，并向 public suffix list（psl，公共后缀列表）提交收录申请。 从表面上看，这似乎是一个值得鼓励的趋势：更多开发者参与互联网基础设施建设，更多免费域名资源进入公共生态。 但热潮背后也存在一些值得警惕的问题。 部分项目将… 近年来，随着开源管理面板、自动化部署工具以及 ai 编程技术的普及，搭建一个免费子域名分发平台的技术门槛正在不断降低。 与此同时，github 等开源社区中，越来越多的个人开发者开始尝试运营免费公共后缀，并向 public suffix list（psl，公共后缀列表）提交收录申请。 从表面上看，这似乎是一个值得鼓励的趋势：更多开发者参与互联网基础设施建设，更多免费域名资源进入公共生态。 但热潮背后也存在一些值得警惕的问题。 部分项目将… 域名建站 nodeloc 免费/可领 今日新增">
+               data-ts="2026-12-25T20:13:36+00:00" data-text="免费。100milionseek 每日一亿 token 免费算力一键自动领 key 工具  😀😀😀 遵循“开箱即用，极简交付”原则，零复杂配置，一键下号并提取可用 api key。 https://disk.yandex.ru/d/u9hofglho_ox_q 😀😀😀 遵循“开箱即用，极简交付”原则，零复杂配置，一键下号并提取可用 api key。 https://disk.yandex.ru/d/u9hofglho_ox_q ai 额度 nodeloc 免费/可领 入口清晰 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="KE5ZCE" title="点击复制帖子编号、标题和链接">#KE5ZCE</button><span class="cat-badge">🌐 域名建站</span>
+          <button class="card-no" type="button" data-pid="VPKW7X" title="点击复制帖子编号、标题和链接">#VPKW7X</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf ok">确定</span>
-          <span class="score">50</span>
+          <span class="score">65</span>
         </div>
-        <h3 class="title"><a href="https://www.nodeloc.com/t/124233" target="_blank" rel="noopener">别把 PSL 当作极客勋章：免费域名背后的运营责任</a></h3>
-        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 12:39）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
-        <p class="desc">近年来，随着开源管理面板、自动化部署工具以及 AI 编程技术的普及，搭建一个免费子域名分发平台的技术门槛正在不断降低。 与此同时，GitHub 等开源社区中，越来越多的个人开发者开始尝试运营免费公共后缀，并向 Public Suffix List（PSL，公共后缀列表）提交收录申请。 从表面上看，这似乎是一个值得鼓励的趋势：更多开发者参与互联网基础设施建设，更多免费域名资源进入公共生态。 但热潮背后也存在一些值得警惕的问题。 部分项目将…</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
+        <h3 class="title"><a href="https://www.nodeloc.com/t/124283" target="_blank" rel="noopener">免费。100milionseek 每日一亿 Token 免费算力一键自动领 Key 工具</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 20:13）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
+        <p class="desc">😀😀😀 遵循“开箱即用，极简交付”原则，零复杂配置，一键下号并提取可用 API Key。 https://disk.yandex.ru/d/U9hOFGLHo_OX_Q</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">NodeLoc</span>
           <span class="time">今日</span>
-          <a class="go" href="https://www.nodeloc.com/t/124233" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://www.nodeloc.com/t/124233">https://www.nodeloc.com/t/124233</span>
+          <a class="go" href="https://www.nodeloc.com/t/124283" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.nodeloc.com/t/124283">https://www.nodeloc.com/t/124283</span>
         </div>
       </article>
       <article class="card pick-card is-new"
-               data-pid="DHX4N3" data-cat="AI 额度" data-score="40"
+               data-pid="4LYXQQ" data-cat="域名建站" data-score="60"
                data-new="1" data-scope="new"
-               data-ts="2026-12-25T12:56:35+00:00" data-text="白嫖每天10亿deepseek  白嫖每天10亿deepseek，还有geminihelium可以用速度冲！不友好的地方:有广告，并且不能反代。哪位大神开发下反代https://freecode.sh/?ref=nughnategqug 白嫖每天10亿deepseek，还有geminihelium可以用速度冲！不友好的地方:有广告，并且不能反代。哪位大神开发下反代https://freecode.sh/?ref=nughnategqug ai 额度 nodeseek 免费/可领 入口清晰 今日新增 -含推广">
+               data-ts="2026-12-25T13:51:07+00:00" data-text="henna邮箱 — 免费注册@nloc.im  很久没人用了，新增了新后缀@nloc.im 现在你可以注册［前缀］@nloc.im了 https://mail.299282.xyz 很久没人用了，新增了新后缀@nloc.im 现在你可以注册［前缀］@nloc.im了 https://mail.299282.xyz 域名建站 nodeloc 免费/可领 入口清晰 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="DHX4N3" title="点击复制帖子编号、标题和链接">#DHX4N3</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="4LYXQQ" title="点击复制帖子编号、标题和链接">#4LYXQQ</button><span class="cat-badge">🌐 域名建站</span>
           <span class="conf ok">确定</span>
-          <span class="score">40</span>
+          <span class="score">60</span>
         </div>
-        <h3 class="title"><a href="https://www.nodeseek.com/post-1156689-1" target="_blank" rel="noopener">白嫖每天10亿deepseek</a></h3>
-        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 12:56）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span><span class="tag bad">含推广/邀请</span></div>
-        <p class="desc">白嫖每天10亿deepseek，还有GeminiHelium可以用速度冲！不友好的地方:有广告，并且不能反代。哪位大神开发下反代https://freecode.sh/?ref=NUgHnaTEGqug</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i><i class="n">−25 含推广</i></div>
+        <h3 class="title"><a href="https://www.nodeloc.com/t/124248" target="_blank" rel="noopener">Henna邮箱 — 免费注册@nloc.im</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 13:51）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
+        <p class="desc">很久没人用了，新增了新后缀@nloc.im 现在你可以注册［前缀］@nloc.im了 https://mail.299282.xyz</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">NodeLoc</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://www.nodeloc.com/t/124248" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.nodeloc.com/t/124248">https://www.nodeloc.com/t/124248</span>
+        </div>
+      </article>
+      <article class="card pick-card is-new"
+               data-pid="QRCFPM" data-cat="生活羊毛" data-score="55"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-26T00:50:23+00:00" data-text="参加 adc ai 电影制作竞赛，白嫖 30000 积分，畅跑 seedance 2.5！  第106届国际艺术指导协会年度奖（adc106thannualawards）与capcutai联合推出的全新“ai电影制作”（aifilmmaking-capcutai）竞赛单元。该赛事面向全球独立创作者免费开放，鼓励创作者以“一人剧组”（thesoloagency）的形式独立完成短片创作。奖项设置与奖金池（总计$ 第106届国际艺术指导协会年度奖（adc106thannualawards）与capcutai联合推出的全新“ai电影制作”（aifilmmaking-capcutai）竞赛单元。该赛事面向全球独立创作者免费开放，鼓励创作者以“一人剧组”（thesoloagency）的形式独立完成短片创作。奖项设置与奖金池（总计$ 生活羊毛 nodeseek 免费/可领 人人可用 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="QRCFPM" title="点击复制帖子编号、标题和链接">#QRCFPM</button><span class="cat-badge">🧧 生活羊毛</span>
+          <span class="conf ok">确定</span>
+          <span class="score">55</span>
+        </div>
+        <h3 class="title"><a href="https://www.nodeseek.com/post-1157634-1" target="_blank" rel="noopener">参加 ADC AI 电影制作竞赛，白嫖 30000 积分，畅跑 Seedance 2.5！</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 00:50）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        <p class="desc">第106届国际艺术指导协会年度奖（ADC106thAnnualAwards）与CapCutAI联合推出的全新“AI电影制作”（AIFilmmaking-CapCutAI）竞赛单元。该赛事面向全球独立创作者免费开放，鼓励创作者以“一人剧组”（TheSoloAgency）的形式独立完成短片创作。奖项设置与奖金池（总计$</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+5 人人可用</i><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">NodeSeek</span>
           <span class="time">今日</span>
-          <a class="go" href="https://www.nodeseek.com/post-1156689-1" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://www.nodeseek.com/post-1156689-1">https://www.nodeseek.com/post-1156689-1</span>
-        </div>
-      </article>
-      <article class="card pick-card is-new"
-               data-pid="2A35KZ" data-cat="其他" data-score="40"
-               data-new="1" data-scope="new"
-               data-ts="2026-12-25T19:26:00+08:00" data-text="藤迅云包场 羊毛活动  藤迅云包场 羊毛活动
-《明日乐园》30天领一次
-19:30  看15分钟 1500份
-20:00  看15分钟 1500份
-20:00  看30分钟 666份
-20:30  看15分钟 1000份
-21:00  看15分钟 3900份
-21:00  看30分钟 239份
-21:30  看15分钟 1700份
-22:00  看15分钟 1000份
-https://film.video.qq.com/h5/cloud-party-ip/cid/mzc002002tzfibz/?h 藤迅云包场 羊毛活动
-《明日乐园》30天领一次
-19:30  看15分钟 1500份
-20:00  看15分钟 1500份
-20:00  看30分钟 666份
-20:30  看15分钟 1000份
-21:00  看15分钟 3900份
-21:00  看30分钟 239份
-21:30  看15分钟 1700份
-22:00  看15分钟 1000份
-https://film.video.qq.com/h5/cloud-party-ip/cid/mzc002002tzfibz/?h 其他 tg·二庆薅羊毛 入口清晰 今日新增">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="2A35KZ" title="点击复制帖子编号、标题和链接">#2A35KZ</button><span class="cat-badge">📦 其他</span>
-          <span class="conf ok">确定</span>
-          <span class="score">40</span>
-        </div>
-        <h3 class="title"><a href="https://t.me/erqing/45502" target="_blank" rel="noopener">藤迅云包场 羊毛活动</a></h3>
-        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 19:26）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">入口清晰</span></div>
-        <p class="desc">藤迅云包场 羊毛活动
-《明日乐园》30天领一次
-19:30  看15分钟 1500份
-20:00  看15分钟 1500份
-20:00  看30分钟 666份
-20:30  看15分钟 1000份
-21:00  看15分钟 3900份
-21:00  看30分钟 239份
-21:30  看15分钟 1700份
-22:00  看15分钟 1000份
-https://film.video.qq.com/h5/cloud-party-ip/cid/mzc002002tzfibz/?h</p>
-        <div class="why"><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
-        <div class="card-foot">
-          <span class="source">TG·二庆薅羊毛</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://t.me/erqing/45502" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://t.me/erqing/45502">https://t.me/erqing/45502</span>
-        </div>
-      </article>
-      <article class="card pick-card is-new"
-               data-pid="DTY82L" data-cat="服务器 VPS" data-score="25"
-               data-new="1" data-scope="new"
-               data-ts="2026-12-25T10:21:44+00:00" data-text="natbox: nat vps 50% off for life on yearly plans, from $4.50/year (christmas, ends 26 dec)  hi les, merry christmas from natbox. until saturday 26 december, 23:59 utc , every yearly plan is half price for life : the first year and every yearly renewal after it stay at 50%. code: xmas (yearly billing only, one per account, limited  hi les, merry christmas from natbox. until saturday 26 december, 23:59 utc , every yearly plan is half price for life : the first year and every yearly renewal after it stay at 50%. code: xmas (yearly billing only, one per account, limited 服务器 vps lowendspirit 今日新增">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="DTY82L" title="点击复制帖子编号、标题和链接">#DTY82L</button><span class="cat-badge">🖥️ 服务器 VPS</span>
-          <span class="conf ok">确定</span>
-          <span class="score">25</span>
-        </div>
-        <h3 class="title"><a href="https://lowendspirit.com/discussion/11880/natbox-nat-vps-50-off-for-life-on-yearly-plans-from-4-50-year-christmas-ends-26-dec" target="_blank" rel="noopener">natbox: NAT VPS 50% off for life on yearly plans, from $4.50/year (Christmas, ends 26 Dec)</a></h3>
-        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 10:21）">本次新增</span><span class="tag good">帖子今日发布</span></div>
-        <p class="desc">Hi LES, Merry Christmas from natbox. Until Saturday 26 December, 23:59 UTC , every yearly plan is half price for life : the first year and every yearly renewal after it stay at 50%. Code: XMAS (yearly billing only, one per account, limited</p>
-        <div class="why"><i class="p">+20 今日新增</i></div>
-        <div class="card-foot">
-          <span class="source">LowEndSpirit</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://lowendspirit.com/discussion/11880/natbox-nat-vps-50-off-for-life-on-yearly-plans-from-4-50-year-christmas-ends-26-dec" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://lowendspirit.com/discussion/11880/natbox-nat-vps-50-off-for-life-on-yearly-plans-from-4-50-year-christmas-ends-26-dec">https://lowendspirit.com/discussion/11880/natbox-nat-vps-50-o…</span>
-        </div>
-      </article>
-      <article class="card pick-card is-new"
-               data-pid="ADU9XM" data-cat="其他" data-score="25"
-               data-new="1" data-scope="new"
-               data-ts="2026-12-25T07:51:05+00:00" data-text="免费获得格鲁吉亚 esim，激活每月 0.25 元号码保留计划的教程。  ps:据说号码收不到短信，各位佬自行斟酌 免费获得格鲁吉亚 esim，激活每月 0.25 元号码保留计划的教程。经测试确认可接收 openai 短信。 在官方网站购买，选择 esim 和号码，使用护照验证，即可免费完成购买 激活并充值。扫描二维码将其添加到您的手机，打开官方网站官网，点击右上角的“充值”，输入您的手机号码和充值金额（只需充值 1 格鲁吉亚拉里，约合 2.5 元人民币）。充值后几分钟，您应该会收到一条短信。 取消无限流量套… ps:据说号码收不到短信，各位佬自行斟酌 免费获得格鲁吉亚 esim，激活每月 0.25 元号码保留计划的教程。经测试确认可接收 openai 短信。 在官方网站购买，选择 esim 和号码，使用护照验证，即可免费完成购买 激活并充值。扫描二维码将其添加到您的手机，打开官方网站官网，点击右上角的“充值”，输入您的手机号码和充值金额（只需充值 1 格鲁吉亚拉里，约合 2.5 元人民币）。充值后几分钟，您应该会收到一条短信。 取消无限流量套… 其他 nodeloc白嫖 免费/可领 今日新增 -付费前置 -偏教程">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="ADU9XM" title="点击复制帖子编号、标题和链接">#ADU9XM</button><span class="cat-badge">📦 其他</span>
-          <span class="conf warn">需满足条件</span>
-          <span class="score">25</span>
-        </div>
-        <h3 class="title"><a href="https://www.nodeloc.com/t/124183" target="_blank" rel="noopener">免费获得格鲁吉亚 eSIM，激活每月 0.25 元号码保留计划的教程。</a></h3>
-        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 07:51）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag warn">付费前置</span></div>
-        <p class="desc">ps:据说号码收不到短信，各位佬自行斟酌 免费获得格鲁吉亚 eSIM，激活每月 0.25 元号码保留计划的教程。经测试确认可接收 OpenAI 短信。 在官方网站购买，选择 eSIM 和号码，使用护照验证，即可免费完成购买 激活并充值。扫描二维码将其添加到您的手机，打开官方网站官网，点击右上角的“充值”，输入您的手机号码和充值金额（只需充值 1 格鲁吉亚拉里，约合 2.5 元人民币）。充值后几分钟，您应该会收到一条短信。 取消无限流量套…</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i><i class="n">−15 付费前置</i><i class="n">−10 偏教程</i></div>
-        <div class="card-foot">
-          <span class="source">NodeLoc白嫖</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://www.nodeloc.com/t/124183" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://www.nodeloc.com/t/124183">https://www.nodeloc.com/t/124183</span>
+          <a class="go" href="https://www.nodeseek.com/post-1157634-1" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.nodeseek.com/post-1157634-1">https://www.nodeseek.com/post-1157634-1</span>
         </div>
       </article></div>
   </section>
 
   
-    <section class="group" data-key="AI 额度" data-scope="keep">
+    <section class="group" data-key="AI 额度" data-scope="new">
       <div class="group-head"><h2>✨ AI 额度</h2><div class="line"></div>
-        <span class="portion">13 条</span></div>
+        <span class="portion">11 条 · 另有 2 条在「今日优先」</span></div>
       <div class="cards">
-      <article class="card"
-               data-pid="7S5XA6" data-cat="AI 额度" data-score="65"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T03:36:32+00:00" data-text="chatgpt business 标准 1 席位，首月 $0！  原价 $25.00 / 席位，促销全额抵扣 -$25.00，第一个月直接免费。 领取地址：https://chatgpt.com/pricing/offers?promocode=wthh7yct5wgtrd6h 操作步骤： 1️、登录 chatgpt 账号，打开上面的链接 2️、核对页面价格显示 $25.00 + promotion -$25.00 = $0 3️、确认无误后完成开通 ⚠️** 仅有首月免费，下个月恢复 $25 原价。… 原价 $25.00 / 席位，促销全额抵扣 -$25.00，第一个月直接免费。 领取地址：https://chatgpt.com/pricing/offers?promocode=wthh7yct5wgtrd6h 操作步骤： 1️、登录 chatgpt 账号，打开上面的链接 2️、核对页面价格显示 $25.00 + promotion -$25.00 = $0 3️、确认无误后完成开通 ⚠️** 仅有首月免费，下个月恢复 $25 原价。… ai 额度 nodeloc 免费/可领 入口清晰 今日新增">
+      <article class="card is-new"
+               data-pid="MZNHAK" data-cat="AI 额度" data-score="50"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T15:47:21+00:00" data-text="chatgpt business 标准 首月 $0！  原价 $25.00 / 席位，促销全额抵扣 -$25.00，第一个月直接免费。 🔗 领取地址 实测bybit卡 新加坡机房节点，成功拿下 温馨提示： 确认席位减至1，再绑卡支付，到期前取消自动扣费，以免被反撸 原价 $25.00 / 席位，促销全额抵扣 -$25.00，第一个月直接免费。 🔗 领取地址 实测bybit卡 新加坡机房节点，成功拿下 温馨提示： 确认席位减至1，再绑卡支付，到期前取消自动扣费，以免被反撸 ai 额度 nodeloc白嫖 免费/可领 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="7S5XA6" title="点击复制帖子编号、标题和链接">#7S5XA6</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="MZNHAK" title="点击复制帖子编号、标题和链接">#MZNHAK</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf ok">确定</span>
-          <span class="score">65</span>
+          <span class="score">50</span>
         </div>
-        <h3 class="title"><a href="https://www.nodeloc.com/t/124148" target="_blank" rel="noopener">ChatGPT Business 标准 1 席位，首月 $0！</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
-        <p class="desc">原价 $25.00 / 席位，促销全额抵扣 -$25.00，第一个月直接免费。 领取地址：https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H 操作步骤： 1️、登录 ChatGPT 账号，打开上面的链接 2️、核对页面价格显示 $25.00 + Promotion -$25.00 = $0 3️、确认无误后完成开通 ⚠️** 仅有首月免费，下个月恢复 $25 原价。…</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
+        <h3 class="title"><a href="https://www.nodeloc.com/t/124263" target="_blank" rel="noopener">ChatGPT Business 标准 首月 $0！</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 15:47）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        <p class="desc">原价 $25.00 / 席位，促销全额抵扣 -$25.00，第一个月直接免费。 🔗 领取地址 实测bybit卡 新加坡机房节点，成功拿下 温馨提示： 确认席位减至1，再绑卡支付，到期前取消自动扣费，以免被反撸</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">NodeLoc白嫖</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://www.nodeloc.com/t/124263" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.nodeloc.com/t/124263">https://www.nodeloc.com/t/124263</span>
+        </div>
+      </article>
+      <article class="card is-new"
+               data-pid="Y6Y6T8" data-cat="AI 额度" data-score="50"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T16:49:36+00:00" data-text="🔥白嫖每天 10 亿 deepseek 1214，还有 gemini helium 可以用！  🔥连夜开源了 freecode2api：把 freecode 桌面端转成标准 openai / anthropic 双协议 api 纯 go 零依赖，单文件约 7mb，直接接 claude code、cline 或 openai sdk。 ✨ 核心亮点 1️⃣ 双协议兼容：openai /v1/chat/completions + anthropic /v1/messages（sse 原样透传） 2️⃣ 多号池治理：轮询、失败换号、冷却… 🔥连夜开源了 freecode2api：把 freecode 桌面端转成标准 openai / anthropic 双协议 api 纯 go 零依赖，单文件约 7mb，直接接 claude code、cline 或 openai sdk。 ✨ 核心亮点 1️⃣ 双协议兼容：openai /v1/chat/completions + anthropic /v1/messages（sse 原样透传） 2️⃣ 多号池治理：轮询、失败换号、冷却… ai 额度 nodeloc 免费/可领 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="Y6Y6T8" title="点击复制帖子编号、标题和链接">#Y6Y6T8</button><span class="cat-badge">✨ AI 额度</span>
+          <span class="conf ok">确定</span>
+          <span class="score">50</span>
+        </div>
+        <h3 class="title"><a href="https://www.nodeloc.com/t/124269" target="_blank" rel="noopener">🔥白嫖每天 10 亿 DeepSeek 1214，还有 Gemini Helium 可以用！</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 16:49）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        <p class="desc">🔥连夜开源了 FreeCode2API：把 freecode 桌面端转成标准 OpenAI / Anthropic 双协议 API 纯 Go 零依赖，单文件约 7MB，直接接 Claude Code、Cline 或 OpenAI SDK。 ✨ 核心亮点 1️⃣ 双协议兼容：OpenAI /v1/chat/completions + Anthropic /v1/messages（SSE 原样透传） 2️⃣ 多号池治理：轮询、失败换号、冷却…</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">NodeLoc</span>
           <span class="time">今日</span>
-          <a class="go" href="https://www.nodeloc.com/t/124148" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://www.nodeloc.com/t/124148">https://www.nodeloc.com/t/124148</span>
+          <a class="go" href="https://www.nodeloc.com/t/124269" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.nodeloc.com/t/124269">https://www.nodeloc.com/t/124269</span>
         </div>
       </article>
-      <article class="card"
-               data-pid="FHQDS2" data-cat="AI 额度" data-score="65"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T05:30:00+00:00" data-text="dmit送出假期福利：2张月流量重置卡 每次可以恢复套餐额度的20%  #服务器 dmit 也推出假期福利：每台机器赠送 2 张流量重置卡，最多可以恢复月流量的 20%。例如 1,000gb 的机器，在消耗流量超过 50% 的情况下，可以使用重置卡获得 200gb 额外流量。重置卡到 2027 年 5 月 1 日才会到期，所以短时间内不急着使用。不过还是要吐槽一下：说好的假期促销没了，现在低价机都是缺货状态。查看全文：https://ourl.co/156562 #服务器 dmit 也推出假期福利：每台机器赠送 2 张流量重置卡，最多可以恢复月流量的 20%。例如 1,000gb 的机器，在消耗流量超过 50% 的情况下，可以使用重置卡获得 200gb 额外流量。重置卡到 2027 年 5 月 1 日才会到期，所以短时间内不急着使用。不过还是要吐槽一下：说好的假期促销没了，现在低价机都是缺货状态。查看全文：https://ourl.co/156562 ai 额度 蓝点网 免费/可领 入口清晰 今日新增">
+      <article class="card is-new"
+               data-pid="BQWPWR" data-cat="AI 额度" data-score="45"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-26T03:50:00+08:00" data-text="深夜给大家发福利，白嫖的大模型节点,api key直接接入    ai 额度 linux.do 福利 免费/可领 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="FHQDS2" title="点击复制帖子编号、标题和链接">#FHQDS2</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="BQWPWR" title="点击复制帖子编号、标题和链接">#BQWPWR</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf ok">确定</span>
-          <span class="score">65</span>
+          <span class="score">45</span>
         </div>
-        <h3 class="title"><a href="https://www.landian.news/archives/156562.html" target="_blank" rel="noopener">DMIT送出假期福利：2张月流量重置卡 每次可以恢复套餐额度的20%</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
-        <p class="desc">#服务器 DMIT 也推出假期福利：每台机器赠送 2 张流量重置卡，最多可以恢复月流量的 20%。例如 1,000GB 的机器，在消耗流量超过 50% 的情况下，可以使用重置卡获得 200GB 额外流量。重置卡到 2027 年 5 月 1 日才会到期，所以短时间内不急着使用。不过还是要吐槽一下：说好的假期促销没了，现在低价机都是缺货状态。查看全文：https://ourl.co/156562</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
+        <h3 class="title"><a href="https://linux.do/t/3431591" target="_blank" rel="noopener">深夜给大家发福利，白嫖的大模型节点,API KEY直接接入</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 03:50）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
-          <span class="source">蓝点网</span>
+          <span class="source">linux.do 福利</span>
           <span class="time">今日</span>
-          <a class="go" href="https://www.landian.news/archives/156562.html" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://www.landian.news/archives/156562.html">https://www.landian.news/archives/156562.html</span>
+          <a class="go" href="https://linux.do/t/3431591" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3431591">https://linux.do/t/3431591</span>
         </div>
       </article>
-      <article class="card"
-               data-pid="G9PB9C" data-cat="AI 额度" data-score="65"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T07:03:56+00:00" data-text="今天 gpt 没有重置 但是可以白嫖一个月 team 有条件的可以试试看  优惠链接 https://chatgpt.com/pricing/offers?promocode=wthh7yct5wgtrd6h team 人数选 1 就可以一个月免费试用 到期前记得退订 我是用的美区虚拟卡成功了 貌似一个卡只能领一次 然后切另一个账号就提示没有优惠了 有能成功的回复交流一下 优惠链接 https://chatgpt.com/pricing/offers?promocode=wthh7yct5wgtrd6h team 人数选 1 就可以一个月免费试用 到期前记得退订 我是用的美区虚拟卡成功了 貌似一个卡只能领一次 然后切另一个账号就提示没有优惠了 有能成功的回复交流一下 ai 额度 v2ex 技术 免费/可领 入口清晰 今日新增">
+      <article class="card is-new"
+               data-pid="GVKZBQ" data-cat="AI 额度" data-score="35"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T14:46:30+00:00" data-text="perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期  it之家 12 月 25 日消息，perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （it之家注：现汇率约合 6,689 元人民币） 。 这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。 perplexity ceo 拉温德 · 斯里尼瓦斯（aravind srinivas）昨日在 x 上宣布了这项活动。最初公布的适用范围为使用 perplexity  it之家 12 月 25 日消息，perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （it之家注：现汇率约合 6,689 元人民币） 。 这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。 perplexity ceo 拉温德 · 斯里尼瓦斯（aravind srinivas）昨日在 x 上宣布了这项活动。最初公布的适用范围为使用 perplexity ai 额度 it之家 免费/可领 今日新增 -付费前置">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="G9PB9C" title="点击复制帖子编号、标题和链接">#G9PB9C</button><span class="cat-badge">✨ AI 额度</span>
-          <span class="conf ok">确定</span>
-          <span class="score">65</span>
-        </div>
-        <h3 class="title"><a href="https://www.v2ex.com/t/1267575" target="_blank" rel="noopener">今天 GPT 没有重置 但是可以白嫖一个月 team 有条件的可以试试看</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
-        <p class="desc">优惠链接 https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H team 人数选 1 就可以一个月免费试用 到期前记得退订 我是用的美区虚拟卡成功了 貌似一个卡只能领一次 然后切另一个账号就提示没有优惠了 有能成功的回复交流一下</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
-        <div class="card-foot">
-          <span class="source">V2EX 技术</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://www.v2ex.com/t/1267575" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://www.v2ex.com/t/1267575">https://www.v2ex.com/t/1267575</span>
-        </div>
-      </article>
-      <article class="card"
-               data-pid="AEPY6N" data-cat="AI 额度" data-score="65"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T00:46:00+08:00" data-text="马斯克发邮箱送两周 grok bot，有官方试用计划链接可以获取。  马斯克发邮箱送两周 grok bot，有官方试用计划链接可以获取。
-https://grok.com/plans https://grok.com/plans
-#ai #白嫖 马斯克发邮箱送两周 grok bot，有官方试用计划链接可以获取。
-https://grok.com/plans https://grok.com/plans
-#ai #白嫖 ai 额度 tg·sliverkiss 免费/可领 入口清晰 今日新增">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="AEPY6N" title="点击复制帖子编号、标题和链接">#AEPY6N</button><span class="cat-badge">✨ AI 额度</span>
-          <span class="conf ok">确定</span>
-          <span class="score">65</span>
-        </div>
-        <h3 class="title"><a href="https://t.me/sliverkiss_blog/1156" target="_blank" rel="noopener">马斯克发邮箱送两周 Grok Bot，有官方试用计划链接可以获取。</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span></div>
-        <p class="desc">马斯克发邮箱送两周 Grok Bot，有官方试用计划链接可以获取。
-https://grok.com/plans https://grok.com/plans
-#ai #白嫖</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
-        <div class="card-foot">
-          <span class="source">TG·Sliverkiss</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://t.me/sliverkiss_blog/1156" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://t.me/sliverkiss_blog/1156">https://t.me/sliverkiss_blog/1156</span>
-        </div>
-      </article>
-      <article class="card"
-               data-pid="NFYURL" data-cat="AI 额度" data-score="53"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-24T22:16:00+08:00" data-text="参加 anthropic smb workshop 有机会免费获得1个月 claude max（价值$100）。仅限新用户，需要工作邮箱并经过审核。  参加 anthropic smb workshop 有机会免费获得1个月 claude max（价值$100）。仅限新用户，需要工作邮箱并经过审核。
-https://luma.com/elt7174s https://luma.com/elt7174s
-#ai #白嫖 参加 anthropic smb workshop 有机会免费获得1个月 claude max（价值$100）。仅限新用户，需要工作邮箱并经过审核。
-https://luma.com/elt7174s https://luma.com/elt7174s
-#ai #白嫖 ai 额度 tg·sliverkiss 免费/可领 入口清晰 今日新增 -限地区">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="NFYURL" title="点击复制帖子编号、标题和链接">#NFYURL</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="GVKZBQ" title="点击复制帖子编号、标题和链接">#GVKZBQ</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf warn">需满足条件</span>
-          <span class="score">53</span>
+          <span class="score">35</span>
         </div>
-        <h3 class="title"><a href="https://t.me/sliverkiss_blog/1152" target="_blank" rel="noopener">参加 Anthropic SMB Workshop 有机会免费获得1个月 Claude Max（价值$100）。仅限新用户，需要工作邮箱并经过审核。</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span><span class="tag warn">限地区</span></div>
-        <p class="desc">参加 Anthropic SMB Workshop 有机会免费获得1个月 Claude Max（价值$100）。仅限新用户，需要工作邮箱并经过审核。
-https://luma.com/elt7174s https://luma.com/elt7174s
+        <h3 class="title"><a href="https://www.ithome.com/1/047/753.htm" target="_blank" rel="noopener">Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 14:46）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag warn">付费前置</span></div>
+        <p class="desc">IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （IT之家注：现汇率约合 6,689 元人民币） 。 这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。 Perplexity CEO 拉温德 · 斯里尼瓦斯（Aravind Srinivas）昨日在 X 上宣布了这项活动。最初公布的适用范围为使用 Perplexity</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i><i class="n">−15 付费前置</i></div>
+        <div class="card-foot">
+          <span class="source">IT之家</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://www.ithome.com/1/047/753.htm" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.ithome.com/1/047/753.htm">https://www.ithome.com/1/047/753.htm</span>
+        </div>
+      </article>
+      <article class="card is-new"
+               data-pid="ATPR8K" data-cat="AI 额度" data-score="30"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-26T00:32:00+08:00" data-text="付费用户可获得 perplexity 编程智能体额度，价值约 1000 美元（10万点），有效期至 2027 年 1 月 2 日。  付费用户可获得 perplexity 编程智能体额度，价值约 1000 美元（10万点），有效期至 2027 年 1 月 2 日。
+#ai #白嫖 付费用户可获得 perplexity 编程智能体额度，价值约 1000 美元（10万点），有效期至 2027 年 1 月 2 日。
+#ai #白嫖 ai 额度 tg·sliverkiss 免费/可领 今日新增 -付费前置">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="ATPR8K" title="点击复制帖子编号、标题和链接">#ATPR8K</button><span class="cat-badge">✨ AI 额度</span>
+          <span class="conf warn">需满足条件</span>
+          <span class="score">30</span>
+        </div>
+        <h3 class="title"><a href="https://t.me/sliverkiss_blog/1162" target="_blank" rel="noopener">付费用户可获得 Perplexity 编程智能体额度，价值约 1000 美元（10万点），有效期至 2027 年 1 月 2 日。</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 00:32）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag warn">付费前置</span></div>
+        <p class="desc">付费用户可获得 Perplexity 编程智能体额度，价值约 1000 美元（10万点），有效期至 2027 年 1 月 2 日。
 #ai #白嫖</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i><i class="n">−12 限地区</i></div>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i><i class="n">−15 付费前置</i></div>
         <div class="card-foot">
           <span class="source">TG·Sliverkiss</span>
           <span class="time">今日</span>
-          <a class="go" href="https://t.me/sliverkiss_blog/1152" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://t.me/sliverkiss_blog/1152">https://t.me/sliverkiss_blog/1152</span>
+          <a class="go" href="https://t.me/sliverkiss_blog/1162" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://t.me/sliverkiss_blog/1162">https://t.me/sliverkiss_blog/1162</span>
         </div>
       </article>
-      <article class="card"
-               data-pid="5PBRY7" data-cat="AI 额度" data-score="45"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T13:20:00+08:00" data-text="grok bot 两周免费邀请试用    ai 额度 linux.do 福利 免费/可领 今日新增">
+      <article class="card is-new"
+               data-pid="JCKYRN" data-cat="AI 额度" data-score="20"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T23:52:00+08:00" data-text="chatgpt business 标准 1 席位，首月 $0！    ai 额度 linux.do 福利 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="5PBRY7" title="点击复制帖子编号、标题和链接">#5PBRY7</button><span class="cat-badge">✨ AI 额度</span>
-          <span class="conf ok">确定</span>
-          <span class="score">45</span>
-        </div>
-        <h3 class="title"><a href="https://linux.do/t/3427680" target="_blank" rel="noopener">grok bot 两周免费邀请试用</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
-        
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
-        <div class="card-foot">
-          <span class="source">linux.do 福利</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://linux.do/t/3427680" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://linux.do/t/3427680">https://linux.do/t/3427680</span>
-        </div>
-      </article>
-      <article class="card"
-               data-pid="3M6DH4" data-cat="AI 额度" data-score="45"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T11:03:00+08:00" data-text="grok bot免费两周试用    ai 额度 linux.do 福利 免费/可领 今日新增">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="3M6DH4" title="点击复制帖子编号、标题和链接">#3M6DH4</button><span class="cat-badge">✨ AI 额度</span>
-          <span class="conf ok">确定</span>
-          <span class="score">45</span>
-        </div>
-        <h3 class="title"><a href="https://linux.do/t/3426806" target="_blank" rel="noopener">grok bot免费两周试用</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
-        
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
-        <div class="card-foot">
-          <span class="source">linux.do 福利</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://linux.do/t/3426806" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://linux.do/t/3426806">https://linux.do/t/3426806</span>
-        </div>
-      </article>
-      <article class="card"
-               data-pid="ZHLGKE" data-cat="AI 额度" data-score="45"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T10:55:00+08:00" data-text="【openlux】12/25｜客户端gpt-4o 免费用，留 id 送 3.5 元体验额度    ai 额度 linux.do 福利 免费/可领 今日新增">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="ZHLGKE" title="点击复制帖子编号、标题和链接">#ZHLGKE</button><span class="cat-badge">✨ AI 额度</span>
-          <span class="conf ok">确定</span>
-          <span class="score">45</span>
-        </div>
-        <h3 class="title"><a href="https://linux.do/t/3426724" target="_blank" rel="noopener">【OpenLux】12/25｜客户端GPT-4o 免费用，留 ID 送 3.5 元体验额度</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
-        
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
-        <div class="card-foot">
-          <span class="source">linux.do 福利</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://linux.do/t/3426724" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://linux.do/t/3426724">https://linux.do/t/3426724</span>
-        </div>
-      </article>
-      <article class="card"
-               data-pid="V8YX5N" data-cat="AI 额度" data-score="40"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T06:30:00+00:00" data-text="vercel token pass ai订阅送上假期福利：重置用户已使用额度  #ai vercel token pass ai 订阅送上假期福利：重置用户已使用额度。不过 vercel 的重置并非 100% 回满，是按照用户当前使用量 50% 计算的。例如已经用尽所有额度的情况下，当前恢复为 50%。用户可以前往 ai 网关检查重置后的剩余用量，此次重置也适用于 5 美元丐版订阅。查看全文：https://ourl.co/156564 #ai vercel token pass ai 订阅送上假期福利：重置用户已使用额度。不过 vercel 的重置并非 100% 回满，是按照用户当前使用量 50% 计算的。例如已经用尽所有额度的情况下，当前恢复为 50%。用户可以前往 ai 网关检查重置后的剩余用量，此次重置也适用于 5 美元丐版订阅。查看全文：https://ourl.co/156564 ai 额度 蓝点网 入口清晰 今日新增">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="V8YX5N" title="点击复制帖子编号、标题和链接">#V8YX5N</button><span class="cat-badge">✨ AI 额度</span>
-          <span class="conf ok">确定</span>
-          <span class="score">40</span>
-        </div>
-        <h3 class="title"><a href="https://www.landian.news/archives/156564.html" target="_blank" rel="noopener">Vercel Token Pass AI订阅送上假期福利：重置用户已使用额度</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">入口清晰</span></div>
-        <p class="desc">#AI Vercel Token Pass AI 订阅送上假期福利：重置用户已使用额度。不过 Vercel 的重置并非 100% 回满，是按照用户当前使用量 50% 计算的。例如已经用尽所有额度的情况下，当前恢复为 50%。用户可以前往 AI 网关检查重置后的剩余用量，此次重置也适用于 5 美元丐版订阅。查看全文：https://ourl.co/156564</p>
-        <div class="why"><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i></div>
-        <div class="card-foot">
-          <span class="source">蓝点网</span>
-          <span class="time">今日</span>
-          <a class="go" href="https://www.landian.news/archives/156564.html" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://www.landian.news/archives/156564.html">https://www.landian.news/archives/156564.html</span>
-        </div>
-      </article>
-      <article class="card"
-               data-pid="M9CPBH" data-cat="AI 额度" data-score="20"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T11:33:00+08:00" data-text="chatgpt 圣诞福利，送一个月 team 订阅    ai 额度 linux.do 福利 今日新增">
-        <div class="card-top">
-          <button class="card-no" type="button" data-pid="M9CPBH" title="点击复制帖子编号、标题和链接">#M9CPBH</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="JCKYRN" title="点击复制帖子编号、标题和链接">#JCKYRN</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf ok">确定</span>
           <span class="score">20</span>
         </div>
-        <h3 class="title"><a href="https://linux.do/t/3427119" target="_blank" rel="noopener">ChatGPT 圣诞福利，送一个月 Team 订阅</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span></div>
+        <h3 class="title"><a href="https://linux.do/t/3431161" target="_blank" rel="noopener">ChatGPT Business 标准 1 席位，首月 $0！</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 23:52）">本次新增</span><span class="tag good">帖子今日发布</span></div>
         
         <div class="why"><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">linux.do 福利</span>
           <span class="time">今日</span>
-          <a class="go" href="https://linux.do/t/3427119" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://linux.do/t/3427119">https://linux.do/t/3427119</span>
+          <a class="go" href="https://linux.do/t/3431161" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3431161">https://linux.do/t/3431161</span>
         </div>
       </article>
-      <article class="card"
-               data-pid="2XRSLH" data-cat="AI 额度" data-score="20"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T12:40:00+08:00" data-text="【富可敌国】soleapi｜kiro claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 claude | 新人注册送 $5，回帖加群再送 $5    ai 额度 linux.do 福利 今日新增">
+      <article class="card is-new"
+               data-pid="H8S7RP" data-cat="AI 额度" data-score="20"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T21:01:00+08:00" data-text="zcode的weekend 福利 1亿glm5.4抓紧领    ai 额度 linux.do 福利 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="2XRSLH" title="点击复制帖子编号、标题和链接">#2XRSLH</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="H8S7RP" title="点击复制帖子编号、标题和链接">#H8S7RP</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf ok">确定</span>
           <span class="score">20</span>
         </div>
-        <h3 class="title"><a href="https://linux.do/t/3427486" target="_blank" rel="noopener">【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span></div>
+        <h3 class="title"><a href="https://linux.do/t/3430360" target="_blank" rel="noopener">zcode的weekend 福利 1亿glm5.4抓紧领</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 21:01）">本次新增</span><span class="tag good">帖子今日发布</span></div>
         
         <div class="why"><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">linux.do 福利</span>
           <span class="time">今日</span>
-          <a class="go" href="https://linux.do/t/3427486" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://linux.do/t/3427486">https://linux.do/t/3427486</span>
+          <a class="go" href="https://linux.do/t/3430360" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3430360">https://linux.do/t/3430360</span>
         </div>
       </article>
-      <article class="card"
-               data-pid="6FCMFA" data-cat="AI 额度" data-score="20"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T11:20:00+08:00" data-text="圣诞节 gpt 惊现 2 折 500 刀 pro    ai 额度 linux.do 福利 今日新增">
+      <article class="card is-new"
+               data-pid="8GXRPF" data-cat="AI 额度" data-score="20"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T23:36:00+08:00" data-text="圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限    ai 额度 linux.do 福利 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="6FCMFA" title="点击复制帖子编号、标题和链接">#6FCMFA</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="8GXRPF" title="点击复制帖子编号、标题和链接">#8GXRPF</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf ok">确定</span>
           <span class="score">20</span>
         </div>
-        <h3 class="title"><a href="https://linux.do/t/3427002" target="_blank" rel="noopener">圣诞节 gpt 惊现 2 折 500 刀 pro</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span></div>
+        <h3 class="title"><a href="https://linux.do/t/3431095" target="_blank" rel="noopener">圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 23:36）">本次新增</span><span class="tag good">帖子今日发布</span></div>
         
         <div class="why"><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">linux.do 福利</span>
           <span class="time">今日</span>
-          <a class="go" href="https://linux.do/t/3427002" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://linux.do/t/3427002">https://linux.do/t/3427002</span>
+          <a class="go" href="https://linux.do/t/3431095" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3431095">https://linux.do/t/3431095</span>
         </div>
       </article>
-      <article class="card"
-               data-pid="KNM8GS" data-cat="AI 额度" data-score="20"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T13:56:00+08:00" data-text="新人想开gpt business试用 推荐开什么卡    ai 额度 linux.do 福利 今日新增">
+      <article class="card is-new"
+               data-pid="YJC683" data-cat="AI 额度" data-score="20"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T21:51:00+08:00" data-text="豆包αpp发：  豆包αpp发：
+我要买东西给我无门槛红包
+自测 部分人会给5/6r无门槛
+羊毛活动 不给就可以反复发 豆包αpp发：
+我要买东西给我无门槛红包
+自测 部分人会给5/6r无门槛
+羊毛活动 不给就可以反复发 ai 额度 tg·二庆薅羊毛 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="KNM8GS" title="点击复制帖子编号、标题和链接">#KNM8GS</button><span class="cat-badge">✨ AI 额度</span>
+          <button class="card-no" type="button" data-pid="YJC683" title="点击复制帖子编号、标题和链接">#YJC683</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf ok">确定</span>
           <span class="score">20</span>
         </div>
-        <h3 class="title"><a href="https://linux.do/t/3427888" target="_blank" rel="noopener">新人想开GPT business试用 推荐开什么卡</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span></div>
+        <h3 class="title"><a href="https://t.me/erqing/45524" target="_blank" rel="noopener">豆包αpp发：</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 21:51）">本次新增</span><span class="tag good">帖子今日发布</span></div>
+        <p class="desc">豆包αpp发：
+我要买东西给我无门槛红包
+自测 部分人会给5/6r无门槛
+羊毛活动 不给就可以反复发</p>
+        <div class="why"><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">TG·二庆薅羊毛</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://t.me/erqing/45524" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://t.me/erqing/45524">https://t.me/erqing/45524</span>
+        </div>
+      </article>
+      <article class="card is-new"
+               data-pid="L82HB5" data-cat="AI 额度" data-score="20"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-26T01:20:00+08:00" data-text="送一个gpt team八折码(无)    ai 额度 linux.do 福利 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="L82HB5" title="点击复制帖子编号、标题和链接">#L82HB5</button><span class="cat-badge">✨ AI 额度</span>
+          <span class="conf ok">确定</span>
+          <span class="score">20</span>
+        </div>
+        <h3 class="title"><a href="https://linux.do/t/3431403" target="_blank" rel="noopener">送一个GPT TEAM八折码(无)</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 01:20）">本次新增</span><span class="tag good">帖子今日发布</span></div>
         
         <div class="why"><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">linux.do 福利</span>
           <span class="time">今日</span>
-          <a class="go" href="https://linux.do/t/3427888" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://linux.do/t/3427888">https://linux.do/t/3427888</span>
+          <a class="go" href="https://linux.do/t/3431403" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3431403">https://linux.do/t/3431403</span>
+        </div>
+      </article>
+      <article class="card is-new"
+               data-pid="UQ7GD4" data-cat="AI 额度" data-score="20"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T21:16:00+08:00" data-text="🚨 chatgpt business 首月 0 刀的官方优惠链接又来了！    ai 额度 linux.do 福利 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="UQ7GD4" title="点击复制帖子编号、标题和链接">#UQ7GD4</button><span class="cat-badge">✨ AI 额度</span>
+          <span class="conf ok">确定</span>
+          <span class="score">20</span>
+        </div>
+        <h3 class="title"><a href="https://linux.do/t/3430427" target="_blank" rel="noopener">🚨 ChatGPT Business 首月 0 刀的官方优惠链接又来了！</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 21:16）">本次新增</span><span class="tag good">帖子今日发布</span></div>
+        
+        <div class="why"><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">linux.do 福利</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://linux.do/t/3430427" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3430427">https://linux.do/t/3430427</span>
         </div>
       </article></div>
     </section>
-    <section class="group" data-key="服务器 VPS" data-scope="keep">
+    <section class="group" data-key="服务器 VPS" data-scope="new">
       <div class="group-head"><h2>🖥️ 服务器 VPS</h2><div class="line"></div>
-        <span class="portion">2 条</span></div>
+        <span class="portion">5 条</span></div>
       <div class="cards">
-      <article class="card"
-               data-pid="JMQ287" data-cat="服务器 VPS" data-score="25"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-24T14:11:14+00:00" data-text="dedicated servers from $44.99/mo (dallas, amsterdam, chicago) - 10% off first month - promo: let10 专用服务器，月租 $44.99 起（达拉斯、阿姆斯特丹、芝加哥）- 首月立减 10% - 优惠码：let10 hey let, a spec sheet alone doesn&#x27;t tell you whether a server is actually a good deal. so this round we went through our dallas, amsterdam, and chicago lineup and picked five where the price-to-spec ratio actually holds up, including one bo 嗨，let，仅凭规格表并不能告诉您服务器是否真的物有所值。因此，这一轮我们查看了达拉斯、阿姆斯特丹和芝加哥的产品阵容，挑选了五款性价比确实过关的产品，其中一款…… 服务器 vps lowendtalk 报价 今日新增">
+      <article class="card is-new"
+               data-pid="XR5NQQ" data-cat="服务器 VPS" data-score="50"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T23:28:20+00:00" data-text="[christmas sale] enderhost | ny kvm vps | 4gb $29.38/yr | 59.2% off recurring | free offsite backups [圣诞特惠] enderhost | 纽约 kvm vps | 4gb $29.38/年 | 续订立减 59.2% | 免费异地备份 merry christmas, lowendtalk! 🎄 we&#x27;re ending 2026 with our biggest budget vps sale yet! enjoy up to 59.2% off recurring pricing on our new york budget kvm vps hosting, along with free daily offsite backups for the lifetime of your service. e merry christmas, lowendtalk! 🎄 we&#x27;re ending 2026 with our biggest budget vps sale yet! enjoy up to 59.2% off recurring pricing on our new york budget kvm vps hosting, along with free daily offsite backups for the lifetime of your service. e 服务器 vps lowendtalk 报价 免费/可领 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="JMQ287" title="点击复制帖子编号、标题和链接">#JMQ287</button><span class="cat-badge">🖥️ 服务器 VPS</span>
+          <button class="card-no" type="button" data-pid="XR5NQQ" title="点击复制帖子编号、标题和链接">#XR5NQQ</button><span class="cat-badge">🖥️ 服务器 VPS</span>
+          <span class="conf ok">确定</span>
+          <span class="score">50</span>
+        </div>
+        <h3 class="title"><a href="https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups" title="[CHRISTMAS SALE] EnderHost | NY KVM VPS | 4GB $29.38/YR | 59.2% OFF Recurring | FREE Offsite Backups" target="_blank" rel="noopener">[圣诞特惠] EnderHost | 纽约 KVM VPS | 4GB $29.38/年 | 续订立减 59.2% | 免费异地备份</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 23:28）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        <p class="desc">Merry Christmas, LowEndTalk! 🎄 We&#x27;re ending 2026 with our biggest Budget VPS sale yet! Enjoy up to 59.2% OFF recurring pricing on our New York Budget KVM VPS Hosting, along with FREE daily offsite backups for the lifetime of your service. E</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">LowEndTalk 报价</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups">https://lowendtalk.com/discussion/225555/christmas-sale-ender…</span>
+        </div>
+      </article>
+      <article class="card is-new"
+               data-pid="CYGGBX" data-cat="服务器 VPS" data-score="25"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T17:27:26+00:00" data-text="christmas special - 80% off on kvm nvme vps - hostsailor  celebrate christmas with 80% off your first annual payment on our kvm nvme vps plans. powered by dual amd epyc 9534 processors and raid10 nvme storage, our kvm vps plans deliver excellent performance. christmas coupon: celebrate80 discount: celebrate christmas with 80% off your first annual payment on our kvm nvme vps plans. powered by dual amd epyc 9534 processors and raid10 nvme storage, our kvm vps plans deliver excellent performance. christmas coupon: celebrate80 discount: 服务器 vps lowendtalk 报价 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="CYGGBX" title="点击复制帖子编号、标题和链接">#CYGGBX</button><span class="cat-badge">🖥️ 服务器 VPS</span>
           <span class="conf ok">确定</span>
           <span class="score">25</span>
         </div>
-        <h3 class="title"><a href="https://lowendtalk.com/discussion/225499/dedicated-servers-from-44-99-mo-dallas-amsterdam-chicago-10-off-first-month-promo-let10" title="Dedicated Servers from $44.99/mo (Dallas, Amsterdam, Chicago) - 10% Off First Month - Promo: LET10" target="_blank" rel="noopener">专用服务器，月租 $44.99 起（达拉斯、阿姆斯特丹、芝加哥）- 首月立减 10% - 优惠码：LET10</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span></div>
-        <p class="desc">嗨，LET，仅凭规格表并不能告诉您服务器是否真的物有所值。因此，这一轮我们查看了达拉斯、阿姆斯特丹和芝加哥的产品阵容，挑选了五款性价比确实过关的产品，其中一款……</p>
+        <h3 class="title"><a href="https://lowendtalk.com/discussion/225541/christmas-special-80-off-on-kvm-nvme-vps-hostsailor" target="_blank" rel="noopener">Christmas Special - 80% OFF on KVM NVMe VPS - HostSailor</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 17:27）">本次新增</span><span class="tag good">帖子今日发布</span></div>
+        <p class="desc">Celebrate Christmas with 80% OFF your first annual payment on our KVM NVMe VPS plans. Powered by Dual AMD EPYC 9534 processors and RAID10 NVMe storage, our KVM VPS plans deliver excellent performance. Christmas Coupon: CELEBRATE80 Discount:</p>
         <div class="why"><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">LowEndTalk 报价</span>
           <span class="time">今日</span>
-          <a class="go" href="https://lowendtalk.com/discussion/225499/dedicated-servers-from-44-99-mo-dallas-amsterdam-chicago-10-off-first-month-promo-let10" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://lowendtalk.com/discussion/225499/dedicated-servers-from-44-99-mo-dallas-amsterdam-chicago-10-off-first-month-promo-let10">https://lowendtalk.com/discussion/225499/dedicated-servers-fr…</span>
+          <a class="go" href="https://lowendtalk.com/discussion/225541/christmas-special-80-off-on-kvm-nvme-vps-hostsailor" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://lowendtalk.com/discussion/225541/christmas-special-80-off-on-kvm-nvme-vps-hostsailor">https://lowendtalk.com/discussion/225541/christmas-special-80…</span>
         </div>
       </article>
-      <article class="card"
-               data-pid="WH4DLY" data-cat="服务器 VPS" data-score="25"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T02:05:37+00:00" data-text="🎄 naranjatech christmas 2026 flash sales  🎄 naranjatech christmas 2026 flash sale #4 — €29/year 🇳🇱 amsterdam, netherlands | amd epyc 7452 | kvm vps | nvme raid10 ⚡ 4 gb ram + 75 gb nvme raid10 — only €29/year! specification details cpu 2 vcpu — amd epyc 7452 ram 4 gb storage 75 gb  🎄 naranjatech christmas 2026 flash sale #4 — €29/year 🇳🇱 amsterdam, netherlands | amd epyc 7452 | kvm vps | nvme raid10 ⚡ 4 gb ram + 75 gb nvme raid10 — only €29/year! specification details cpu 2 vcpu — amd epyc 7452 ram 4 gb storage 75 gb 服务器 vps lowendspirit 今日新增">
+      <article class="card is-new"
+               data-pid="2VLWKP" data-cat="服务器 VPS" data-score="25"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T19:10:21+00:00" data-text="inet.ws – kvm vps | 14 locations usa/ca/eu | from $3/mo | 25% off 3 months | paris new inet.ws – kvm vps | 14个地点美国/加拿大/欧盟|每月$3起| 3个月立减25% |巴黎新 inetcloud inc. — canadian company, in business since 2018. kvm vps in 14 locations across north america and europe. paris is our newest addition. promo code: ll7x516mk2 — 25% off for 3 months. valid until december 31, 2026. new customers, m inetcloud inc. — 加拿大公司，自 2018 年起开始营业。kvm vps 遍布北美和欧洲的 14 个地点。巴黎是我们最新增设的地点。优惠码：ll7x516mk2 — 3个月立减25%。有效期至 2026 年 12 月 31 日。新客户，m 服务器 vps lowendtalk 报价 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="WH4DLY" title="点击复制帖子编号、标题和链接">#WH4DLY</button><span class="cat-badge">🖥️ 服务器 VPS</span>
+          <button class="card-no" type="button" data-pid="2VLWKP" title="点击复制帖子编号、标题和链接">#2VLWKP</button><span class="cat-badge">🖥️ 服务器 VPS</span>
           <span class="conf ok">确定</span>
           <span class="score">25</span>
         </div>
-        <h3 class="title"><a href="https://lowendspirit.com/discussion/11879/naranjatech-christmas-2026-flash-sales" target="_blank" rel="noopener">🎄 NaranjaTech CHRISTMAS 2026 FLASH SALES</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span></div>
-        <p class="desc">🎄 NaranjaTech CHRISTMAS 2026 FLASH SALE #4 — €29/YEAR 🇳🇱 Amsterdam, Netherlands | AMD EPYC 7452 | KVM VPS | NVMe RAID10 ⚡ 4 GB RAM + 75 GB NVMe RAID10 — ONLY €29/YEAR! Specification Details CPU 2 vCPU — AMD EPYC 7452 RAM 4 GB Storage 75 GB</p>
+        <h3 class="title"><a href="https://lowendtalk.com/discussion/225545/inet-ws-kvm-vps-14-locations-usa-ca-eu-from-3-mo-25-off-3-months-paris-new" title="INET.WS – KVM VPS | 14 locations USA/CA/EU | from $3/mo | 25% off 3 months | Paris NEW" target="_blank" rel="noopener">INET.WS – KVM VPS | 14个地点美国/加拿大/欧盟|每月$3起| 3个月立减25% |巴黎新</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 19:10）">本次新增</span><span class="tag good">帖子今日发布</span></div>
+        <p class="desc">inetCloud Inc. — 加拿大公司，自 2018 年起开始营业。KVM VPS 遍布北美和欧洲的 14 个地点。巴黎是我们最新增设的地点。优惠码：LL7X516MK2 — 3个月立减25%。有效期至 2026 年 12 月 31 日。新客户，m</p>
         <div class="why"><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
-          <span class="source">LowEndSpirit</span>
+          <span class="source">LowEndTalk 报价</span>
           <span class="time">今日</span>
-          <a class="go" href="https://lowendspirit.com/discussion/11879/naranjatech-christmas-2026-flash-sales" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://lowendspirit.com/discussion/11879/naranjatech-christmas-2026-flash-sales">https://lowendspirit.com/discussion/11879/naranjatech-christm…</span>
+          <a class="go" href="https://lowendtalk.com/discussion/225545/inet-ws-kvm-vps-14-locations-usa-ca-eu-from-3-mo-25-off-3-months-paris-new" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://lowendtalk.com/discussion/225545/inet-ws-kvm-vps-14-locations-usa-ca-eu-from-3-mo-25-off-3-months-paris-new">https://lowendtalk.com/discussion/225545/inet-ws-kvm-vps-14-l…</span>
+        </div>
+      </article>
+      <article class="card is-new"
+               data-pid="V87RSL" data-cat="服务器 VPS" data-score="25"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T19:00:04+00:00" data-text="skrime - 25% off amd ryzen 5950x &amp; 9950x kvm vps from 5.24€/mo - eygelshoven, nl  25% off amd ryzen until new year&#x27;s eve we&#x27;re closing out the year with 25% off all our amd ryzen kvm plans, ddr4 and ddr5. the sale runs until 31.12.2026, 23:59 cet or while stock lasts. you don&#x27;t need a coupon code, and the discount stays  25% off amd ryzen until new year&#x27;s eve we&#x27;re closing out the year with 25% off all our amd ryzen kvm plans, ddr4 and ddr5. the sale runs until 31.12.2026, 23:59 cet or while stock lasts. you don&#x27;t need a coupon code, and the discount stays 服务器 vps lowendtalk 报价 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="V87RSL" title="点击复制帖子编号、标题和链接">#V87RSL</button><span class="cat-badge">🖥️ 服务器 VPS</span>
+          <span class="conf ok">确定</span>
+          <span class="score">25</span>
+        </div>
+        <h3 class="title"><a href="https://lowendtalk.com/discussion/225544/skrime-25-off-amd-ryzen-5950x-9950x-kvm-vps-from-5-24-mo-eygelshoven-nl" target="_blank" rel="noopener">SKRIME - 25% off AMD RYZEN 5950X &amp; 9950X KVM VPS from 5.24€/mo - Eygelshoven, NL</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 19:00）">本次新增</span><span class="tag good">帖子今日发布</span></div>
+        <p class="desc">25% off AMD RYZEN until New Year&#x27;s Eve We&#x27;re closing out the year with 25% off all our AMD RYZEN KVM plans, DDR4 and DDR5. The sale runs until 31.12.2026, 23:59 CET or while stock lasts. You don&#x27;t need a coupon code, and the discount stays</p>
+        <div class="why"><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">LowEndTalk 报价</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://lowendtalk.com/discussion/225544/skrime-25-off-amd-ryzen-5950x-9950x-kvm-vps-from-5-24-mo-eygelshoven-nl" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://lowendtalk.com/discussion/225544/skrime-25-off-amd-ryzen-5950x-9950x-kvm-vps-from-5-24-mo-eygelshoven-nl">https://lowendtalk.com/discussion/225544/skrime-25-off-amd-ry…</span>
+        </div>
+      </article>
+      <article class="card is-new"
+               data-pid="VBB7GH" data-cat="服务器 VPS" data-score="25"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-26T00:20:10+00:00" data-text="[de] vds.net | amd ryzen 9 9950x vps – 4gb to 32gb ddr5 – nvme – 10gbps – 20% off (lowendtalk)  hello lowendtalk community! we&#x27;re vds.net, offering high-performance amd ryzen 9 9950x vps hosting from our frankfurt, germany location. our ryzen vps plans are powered by amd&#x27;s zen 5 architecture, delivering excellent single-core performan hello lowendtalk community! we&#x27;re vds.net, offering high-performance amd ryzen 9 9950x vps hosting from our frankfurt, germany location. our ryzen vps plans are powered by amd&#x27;s zen 5 architecture, delivering excellent single-core performan 服务器 vps lowendtalk 报价 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="VBB7GH" title="点击复制帖子编号、标题和链接">#VBB7GH</button><span class="cat-badge">🖥️ 服务器 VPS</span>
+          <span class="conf ok">确定</span>
+          <span class="score">25</span>
+        </div>
+        <h3 class="title"><a href="https://lowendtalk.com/discussion/225556/de-vds-net-amd-ryzen-9-9950x-vps-4gb-to-32gb-ddr5-nvme-10gbps-20-off-lowendtalk" target="_blank" rel="noopener">[DE] VDS.net | AMD Ryzen 9 9950X VPS – 4GB to 32GB DDR5 – NVMe – 10Gbps – 20% OFF (LOWENDTALK)</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 00:20）">本次新增</span><span class="tag good">帖子今日发布</span></div>
+        <p class="desc">Hello LowEndTalk community! We&#x27;re VDS.net, offering high-performance AMD Ryzen 9 9950X VPS hosting from our Frankfurt, Germany location. Our Ryzen VPS plans are powered by AMD&#x27;s Zen 5 architecture, delivering excellent single-core performan</p>
+        <div class="why"><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">LowEndTalk 报价</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://lowendtalk.com/discussion/225556/de-vds-net-amd-ryzen-9-9950x-vps-4gb-to-32gb-ddr5-nvme-10gbps-20-off-lowendtalk" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://lowendtalk.com/discussion/225556/de-vds-net-amd-ryzen-9-9950x-vps-4gb-to-32gb-ddr5-nvme-10gbps-20-off-lowendtalk">https://lowendtalk.com/discussion/225556/de-vds-net-amd-ryzen…</span>
         </div>
       </article></div>
     </section>
-    <section class="group" data-key="其他" data-scope="keep">
-      <div class="group-head"><h2>📦 其他</h2><div class="line"></div>
-        <span class="portion">2 条</span></div>
+    <section class="group" data-key="域名建站" data-scope="new">
+      <div class="group-head"><h2>🌐 域名建站</h2><div class="line"></div>
+        <span class="portion">1 条 · 另有 2 条在「今日优先」</span></div>
       <div class="cards">
-      <article class="card"
-               data-pid="ZEAWGH" data-cat="其他" data-score="45"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-25T10:57:00+08:00" data-text="【富可敌国】崇澈 api ｜100+ 模型 · 0.1x倍，l站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】    其他 linux.do 福利 免费/可领 今日新增">
+      <article class="card is-new"
+               data-pid="N7KGZV" data-cat="域名建站" data-score="35"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-26T00:15:00+08:00" data-text="已薅4个 实测白嫖 northwest 首年免费 .com 域名 + 美区虚拟号+域名邮箱（muse &amp; 手搓双方案避坑）    域名建站 linux.do 福利 免费/可领 今日新增 -偏教程">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="ZEAWGH" title="点击复制帖子编号、标题和链接">#ZEAWGH</button><span class="cat-badge">📦 其他</span>
+          <button class="card-no" type="button" data-pid="N7KGZV" title="点击复制帖子编号、标题和链接">#N7KGZV</button><span class="cat-badge">🌐 域名建站</span>
+          <span class="conf ok">确定</span>
+          <span class="score">35</span>
+        </div>
+        <h3 class="title"><a href="https://linux.do/t/3431242" target="_blank" rel="noopener">已薅4个 实测白嫖 Northwest 首年免费 .com 域名 + 美区虚拟号+域名邮箱（Muse &amp; 手搓双方案避坑）</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 00:15）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i><i class="n">−10 偏教程</i></div>
+        <div class="card-foot">
+          <span class="source">linux.do 福利</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://linux.do/t/3431242" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3431242">https://linux.do/t/3431242</span>
+        </div>
+      </article></div>
+    </section>
+    <section class="group" data-key="其他" data-scope="new">
+      <div class="group-head"><h2>📦 其他</h2><div class="line"></div>
+        <span class="portion">2 条 · 另有 3 条在「今日优先」</span></div>
+      <div class="cards">
+      <article class="card is-new"
+               data-pid="XFGAGF" data-cat="其他" data-score="45"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-25T22:31:00+08:00" data-text="team这个免费一个月活动能持续多久    其他 linux.do 福利 免费/可领 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="XFGAGF" title="点击复制帖子编号、标题和链接">#XFGAGF</button><span class="cat-badge">📦 其他</span>
           <span class="conf ok">确定</span>
           <span class="score">45</span>
         </div>
-        <h3 class="title"><a href="https://linux.do/t/3426744" target="_blank" rel="noopener">【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        <h3 class="title"><a href="https://linux.do/t/3430798" target="_blank" rel="noopener">Team这个免费一个月活动能持续多久</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-25 22:31）">本次新增</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
         
         <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
         <div class="card-foot">
           <span class="source">linux.do 福利</span>
           <span class="time">今日</span>
-          <a class="go" href="https://linux.do/t/3426744" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://linux.do/t/3426744">https://linux.do/t/3426744</span>
+          <a class="go" href="https://linux.do/t/3430798" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3430798">https://linux.do/t/3430798</span>
+        </div>
+      </article>
+      <article class="card is-new"
+               data-pid="7V5QNF" data-cat="其他" data-score="20"
+               data-new="1" data-scope="new"
+               data-ts="2026-12-26T01:53:00+08:00" data-text="关于 google ai pro 首季优惠（$4.99/月）（被多次举报）    其他 linux.do 福利 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="7V5QNF" title="点击复制帖子编号、标题和链接">#7V5QNF</button><span class="cat-badge">📦 其他</span>
+          <span class="conf ok">确定</span>
+          <span class="score">20</span>
+        </div>
+        <h3 class="title"><a href="https://linux.do/t/3431474" target="_blank" rel="noopener">关于 Google AI Pro 首季优惠（$4.99/月）（被多次举报）</a></h3>
+        <div class="tags"><span class="tag new" title="发布于上轮之后（12-26 01:53）">本次新增</span><span class="tag good">帖子今日发布</span></div>
+        
+        <div class="why"><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">linux.do 福利</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://linux.do/t/3431474" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3431474">https://linux.do/t/3431474</span>
+        </div>
+      </article></div>
+    </section>
+    <section class="group" data-key="AI 额度" data-scope="catchup">
+      <div class="group-head"><h2>✨ AI 额度</h2><div class="line"></div>
+        <span class="portion">3 条</span></div>
+      <div class="cards">
+      <article class="card"
+               data-pid="G2JZZ4" data-cat="AI 额度" data-score="45"
+               data-new="0" data-scope="catchup"
+               data-ts="2026-12-25T20:32:00+08:00" data-text="gpt business 白嫖一个月    ai 额度 linux.do 福利 免费/可领 今日新增">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="G2JZZ4" title="点击复制帖子编号、标题和链接">#G2JZZ4</button><span class="cat-badge">✨ AI 额度</span>
+          <span class="conf ok">确定</span>
+          <span class="score">45</span>
+        </div>
+        <h3 class="title"><a href="https://linux.do/t/3430237" target="_blank" rel="noopener">GPT Business 白嫖一个月</a></h3>
+        <div class="tags"><span class="tag keep" title="发布于上轮之前（12-25 20:32），上轮未抓到">补抓</span><span class="tag new-soft">今日首见</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">linux.do 福利</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://linux.do/t/3430237" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3430237">https://linux.do/t/3430237</span>
         </div>
       </article>
       <article class="card"
-               data-pid="P9FF42" data-cat="其他" data-score="40"
-               data-new="0" data-scope="keep"
-               data-ts="2026-12-24T16:38:54+00:00" data-text="🎄 圣诞快乐！登录星球，领取 100 能量圣诞礼物  各位 nodeloc 的小伙伴们，圣诞快乐！🎅 星球的灯刚刚亮起来，很高兴能在这个冬天与你相遇。 为了感谢大家的支持，我们准备了一份特别的圣诞礼物。 🎁 100 能量，等你来拆！ 你可以用它给自己换一身新衣服，也可以留着慢慢花。 如何领取？ 登录 planet.nodeloc.com，首次进入请先创建角色。 打开游戏内的「消息」。 找到圣诞礼物，点击「打开礼物」。 100 能量将直接转入你的 nodeloc 社区账号。 活动时间 202… 各位 nodeloc 的小伙伴们，圣诞快乐！🎅 星球的灯刚刚亮起来，很高兴能在这个冬天与你相遇。 为了感谢大家的支持，我们准备了一份特别的圣诞礼物。 🎁 100 能量，等你来拆！ 你可以用它给自己换一身新衣服，也可以留着慢慢花。 如何领取？ 登录 planet.nodeloc.com，首次进入请先创建角色。 打开游戏内的「消息」。 找到圣诞礼物，点击「打开礼物」。 100 能量将直接转入你的 nodeloc 社区账号。 活动时间 202… 其他 nodeloc 免费/可领 今日新增 -偏教程">
+               data-pid="BLPEPU" data-cat="AI 额度" data-score="45"
+               data-new="0" data-scope="catchup"
+               data-ts="2026-12-25T20:17:00+08:00" data-text="gptplus试用/免费一月支付成功    ai 额度 linux.do 福利 免费/可领 今日新增">
         <div class="card-top">
-          <button class="card-no" type="button" data-pid="P9FF42" title="点击复制帖子编号、标题和链接">#P9FF42</button><span class="cat-badge">📦 其他</span>
+          <button class="card-no" type="button" data-pid="BLPEPU" title="点击复制帖子编号、标题和链接">#BLPEPU</button><span class="cat-badge">✨ AI 额度</span>
+          <span class="conf ok">确定</span>
+          <span class="score">45</span>
+        </div>
+        <h3 class="title"><a href="https://linux.do/t/3430189" target="_blank" rel="noopener">GPTplus试用/免费一月支付成功</a></h3>
+        <div class="tags"><span class="tag keep" title="发布于上轮之前（12-25 20:17），上轮未抓到">补抓</span><span class="tag new-soft">今日首见</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
+        
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i></div>
+        <div class="card-foot">
+          <span class="source">linux.do 福利</span>
+          <span class="time">今日</span>
+          <a class="go" href="https://linux.do/t/3430189" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://linux.do/t/3430189">https://linux.do/t/3430189</span>
+        </div>
+      </article>
+      <article class="card"
+               data-pid="S6GYBR" data-cat="AI 额度" data-score="40"
+               data-new="0" data-scope="catchup"
+               data-ts="2026-12-25T05:02:58+00:00" data-text="分享一家卖数据的api提供商:免费用gpt 6.3 astra 但数据会用于训练及售卖  如果项目中不含隐私信息，非公司代码，可以试试 网站链接,含aff #aff : 点此进入 推荐前面套一个 https://pasteguard.com/docs/configuration/pii-detection 过滤到隐私信息 如果项目中不含隐私信息，非公司代码，可以试试 网站链接,含aff #aff : 点此进入 推荐前面套一个 https://pasteguard.com/docs/configuration/pii-detection 过滤到隐私信息 ai 额度 nodeloc 免费/可领 入口清晰 今日新增 -含推广">
+        <div class="card-top">
+          <button class="card-no" type="button" data-pid="S6GYBR" title="点击复制帖子编号、标题和链接">#S6GYBR</button><span class="cat-badge">✨ AI 额度</span>
           <span class="conf ok">确定</span>
           <span class="score">40</span>
         </div>
-        <h3 class="title"><a href="https://www.nodeloc.com/t/124099" target="_blank" rel="noopener">🎄 圣诞快乐！登录星球，领取 100 能量圣诞礼物</a></h3>
-        <div class="tags"><span class="tag keep" title="上轮抓取结果里已有（在榜或未达线）">在榜续留</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span></div>
-        <p class="desc">各位 NodeLoc 的小伙伴们，圣诞快乐！🎅 星球的灯刚刚亮起来，很高兴能在这个冬天与你相遇。 为了感谢大家的支持，我们准备了一份特别的圣诞礼物。 🎁 100 能量，等你来拆！ 你可以用它给自己换一身新衣服，也可以留着慢慢花。 如何领取？ 登录 planet.nodeloc.com，首次进入请先创建角色。 打开游戏内的「消息」。 找到圣诞礼物，点击「打开礼物」。 100 能量将直接转入你的 NodeLoc 社区账号。 活动时间 202…</p>
-        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+20 今日新增</i><i class="n">−10 偏教程</i></div>
+        <h3 class="title"><a href="https://www.nodeloc.com/t/124156" target="_blank" rel="noopener">分享一家卖数据的API提供商:免费用gpt 6.3 astra 但数据会用于训练及售卖</a></h3>
+        <div class="tags"><span class="tag keep" title="发布于上轮之前（12-25 05:02），上轮未抓到">补抓</span><span class="tag new-soft">今日首见</span><span class="tag good">帖子今日发布</span><span class="tag good">免费/可领</span><span class="tag good">入口清晰</span><span class="tag bad">含推广/邀请</span></div>
+        <p class="desc">如果项目中不含隐私信息，非公司代码，可以试试 网站链接,含AFF #AFF : 点此进入 推荐前面套一个 https://pasteguard.com/docs/configuration/pii-detection 过滤到隐私信息</p>
+        <div class="why"><i class="p">+25 免费/可领</i><i class="p">+15 入口清晰</i><i class="p">+20 今日新增</i><i class="n">−25 含推广</i></div>
         <div class="card-foot">
           <span class="source">NodeLoc</span>
           <span class="time">今日</span>
-          <a class="go" href="https://www.nodeloc.com/t/124099" target="_blank" rel="noopener">打开原帖 →</a>
-          <span class="urlline" title="https://www.nodeloc.com/t/124099">https://www.nodeloc.com/t/124099</span>
+          <a class="go" href="https://www.nodeloc.com/t/124156" target="_blank" rel="noopener">打开原帖 →</a>
+          <span class="urlline" title="https://www.nodeloc.com/t/124156">https://www.nodeloc.com/t/124156</span>
         </div>
       </article></div>
     </section>
@@ -805,14 +905,14 @@ https://luma.com/elt7174s https://luma.com/elt7174s
   </details>
 
   <details class="hint">
-    <summary>已排除 336 条 · 点开核对是否误杀</summary>
-    <div class="exc-g"><h4>非科技·无科技特征 <b>（54）</b></h4><ul><li><a href="https://jike.info/topic/60571/京东app官方活动链接可弹0.9-1元无门槛红包" target="_blank" rel="noopener">京东App官方活动链接可弹0.9—1元无门槛红包</a></li><li><a href="https://jike.info/topic/60568/建行信用卡1元购立减金-需在建行生活app参与活动" target="_blank" rel="noopener">建行信用卡1元购立减金，需在建行生活APP参与活动</a></li><li><a href="https://jike.info/topic/60556/江苏-农商行app-数币跨年-红包连连-做数币任务抽消费红包-设188元-8.8元-5.8元档" target="_blank" rel="noopener">江苏·农商行App「数币跨年·红包连连」：做数币任务抽消费红包，设188元、8.8元、5.8元档</a></li><li><a href="https://www.nodeseek.com/post-1156699-1" target="_blank" rel="noopener">E3怎么还有漏网之鱼</a></li><li><a href="https://www.nodeseek.com/post-1156692-1" target="_blank" rel="noopener">70 push 出 taxi la v6only 6刀/年</a></li><li><a href="https://www.nodeseek.com/post-1156688-1" target="_blank" rel="noopener">a/越来越癫了 gmail刚注册没有订阅的状态就弹kyc了</a></li><li><a href="https://www.nodeloc.com/t/123928" target="_blank" rel="noopener">为什么论坛里面帖子这么少</a></li><li><a href="https://www.nodeloc.com/t/124236" target="_blank" rel="noopener">人机验证：请选择下图中的灰色陶瓦与紫色陶瓦【进入帖子或向右滑动图片查看答案】</a></li><li><a href="https://www.nodeloc.com/t/124163" target="_blank" rel="noopener">Topic: Nghề nào đang phất lên &quot;âm thầm&quot; ở thị trường Việt Nam vậy?</a></li><li><a href="https://www.nodeloc.com/t/124227" target="_blank" rel="noopener">好美，欢迎返图</a></li><li><a href="https://www.nodeloc.com/t/124218" target="_blank" rel="noopener">星球「停电夜」任务</a></li><li><a href="https://www.nodeloc.com/t/123767" target="_blank" rel="noopener">[Spotify Premium] 送一个两个月的Spotify Premium兑换码</a></li><li class="more">…还有 42 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>论坛闲聊·标题无发放动作 <b>（44）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1156698-1" target="_blank" rel="noopener">【TQ】Taxi LA IPv6 Only Mini 6刀/年</a></li><li><a href="https://www.nodeseek.com/post-1156696-1" target="_blank" rel="noopener">【NQ】Taxi LA IPv6 Only Mini 6刀/年</a></li><li><a href="https://www.nodeseek.com/post-1156694-1" target="_blank" rel="noopener">【领帽子】圣诞快乐</a></li><li><a href="https://www.nodeseek.com/post-1156693-1" target="_blank" rel="noopener">antigravity圣诞彩蛋，帽子</a></li><li><a href="https://www.nodeseek.com/post-1156685-1" target="_blank" rel="noopener">ns关键词检索项目</a></li><li><a href="https://www.nodeseek.com/post-1156684-1" target="_blank" rel="noopener">kfchost小丑竟是我自己</a></li><li><a href="https://www.nodeseek.com/post-1156679-1" target="_blank" rel="noopener">【NQ+TQ】v6vps：HK 独立IPv4 中国优化，2026-12-25</a></li><li><a href="https://www.nodeloc.com/t/124231" target="_blank" rel="noopener">分享一个人的blog</a></li><li><a href="https://www.nodeloc.com/t/124133" target="_blank" rel="noopener">为了庆祝圣诞节，让我们快速创建一个拥有 310 亿代币的 Muse AI 账户！</a></li><li><a href="https://www.nodeloc.com/t/124237" target="_blank" rel="noopener">推荐域名注册平台 — DNSHE</a></li><li><a href="https://www.nodeloc.com/t/124228" target="_blank" rel="noopener">Telegram看视频突然限速，提示开Premium，以前没出现过</a></li><li><a href="https://www.nodeloc.com/t/124204" target="_blank" rel="noopener">中国公司性爱机器人训练影片曝出，不久的将来将实现鲍鱼自由~</a></li><li class="more">…还有 32 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>讨论帖 <b>（33）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1156697-1" target="_blank" rel="noopener">Codex今天还重置吗？</a></li><li><a href="https://www.nodeseek.com/post-1156686-1" target="_blank" rel="noopener">vmiss会跟进HostDare 取消特价鸡吗？</a></li><li><a href="https://www.nodeloc.com/t/123910" target="_blank" rel="noopener">有没有佬知道这种40元的plus真的假的啊</a></li><li><a href="https://www.nodeloc.com/t/123824" target="_blank" rel="noopener">问一下能求一个FJ.KG的域名额度吗</a></li><li><a href="https://t.me/linux_do_channel/617701" target="_blank" rel="noopener">Lucas (https://t.me/jay_Chou2 @jay_Chou2) 在 https://linux.do/t/topic/3430282/1 U</a></li><li><a href="https://t.me/linux_do_channel/617702" target="_blank" rel="noopener">@iheyjude 在 https://linux.do/t/topic/3430285/1 Google AI Pro 现在还有什么相对优惠稳定的订阅方式吗？</a></li><li><a href="https://t.me/linux_do_channel/617703" target="_blank" rel="noopener">V Engine 在 https://linux.do/t/topic/3430287/1 想入手115网盘长期会员，怎么样性价比最高呀 中发帖</a></li><li><a href="https://t.me/linux_do_channel/617707" target="_blank" rel="noopener">@saiban 在 https://linux.do/t/topic/3430300/1 115 18年 900 活动参与了 总觉得有点.... 中发帖</a></li><li><a href="https://t.me/linux_do_channel/617708" target="_blank" rel="noopener">Birdy (https://t.me/zhangbird050801 @zhangbird050801) 在 https://linux.do/t/topic</a></li><li><a href="https://t.me/linux_do_channel/617709" target="_blank" rel="noopener">Geo (https://t.me/Mareix @Mareix) 在 https://linux.do/t/topic/3430303/1 github连封我</a></li><li><a href="https://t.me/linux_do_channel/617710" target="_blank" rel="noopener">@nanfengyi 在 https://linux.do/t/topic/3430308/1 怎么解决很多站一个聊天窗口只限制100轮对话的问题 中发帖</a></li><li><a href="https://t.me/linux_do_channel/617711" target="_blank" rel="noopener">J.C (https://t.me/JacksonDnie @JacksonDnie) 在 https://linux.do/t/topic/3430316/1</a></li><li class="more">…还有 21 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>往期未选 <b>（29）</b><small> · 今日之前展示过、未发帖（最早沉到 2026-12-23）。今天的候选仍在榜上</small></h4><ul><li><a href="https://www.nodeloc.com/t/123965" target="_blank" rel="noopener">DNSHE免费域名永久升级-互助回助帖</a></li><li><a href="https://www.nodeloc.com/t/123886" target="_blank" rel="noopener">DNSHE免费域名永久升级-互助回助</a></li><li><a href="https://www.nodeloc.com/t/123842" target="_blank" rel="noopener">DNSHE免费域名永久升级-互助</a></li><li><a href="https://www.nodeloc.com/t/123981" target="_blank" rel="noopener">DNSHE免费永久域名互帮互助</a></li><li><a href="https://www.nodeloc.com/t/123911" target="_blank" rel="noopener">RecoveryFox × WonderFox 圣诞限时免费送正版软件</a></li><li><a href="https://wzfou.com/cloudflare-email-routing-sending/" target="_blank" rel="noopener">Cloudflare免费域名邮箱申请与使用-Email Routing收信和Email Sending发信教程</a></li><li><a href="https://t.me/sliverkiss_blog/1140" target="_blank" rel="noopener">豆包更新了 Kimi K3.2 Flash 模型，提供限时0.08x的使用率。</a></li><li><a href="https://t.me/sliverkiss_blog/1141" target="_blank" rel="noopener">Pro档用户每月赠送API额度。100美元档赠送100美元额度，可调用GPT模型。</a></li><li><a href="https://t.me/sliverkiss_blog/1142" target="_blank" rel="noopener">落笔的网页端和API全部免费开放，无需兑换码。注意，单账号API每分钟最多5次提交。</a></li><li><a href="https://t.me/sliverkiss_blog/1145" target="_blank" rel="noopener">workbuddy 提供 Kimi 3.2 Flash 模型免费试用，试用时长为 3 天。</a></li><li><a href="https://t.me/sliverkiss_blog/1146" target="_blank" rel="noopener">key ruo公益站开闸了，免费提供 GPT-6.3 Astra 模型API，不需要充值。算力资源有限，请大家合理使用。</a></li><li><a href="https://t.me/sliverkiss_blog/1147" target="_blank" rel="noopener">MegaSeek 每天免费使用 1 亿 Tokens，可以提供 DeepSeek V4.1 Flash 模型。</a></li><li class="more">…还有 17 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>非科技·科技资讯 <b>（25）</b></h4><ul><li><a href="https://www.nodeloc.com/t/124232" target="_blank" rel="noopener">ChatGPT连QuickStart插件，白嫖1250点额度（约$50）</a></li><li><a href="https://www.ithome.com/1/047/727.htm" target="_blank" rel="noopener">抖音打击账号买卖引流等黑灰产，今年已配合警方抓获嫌疑人 38 名</a></li><li><a href="https://www.ithome.com/1/047/726.htm" target="_blank" rel="noopener">王腾谈国产品牌弃用四曲屏：成本太贵，除了视觉收益其他体验上的提升不大</a></li><li><a href="https://www.ithome.com/1/047/725.htm" target="_blank" rel="noopener">欧洲车企越来越依赖中国零部件：进口电机数量增长至 24 倍，零跑欧宝合作车型计划 2028 年上市</a></li><li><a href="https://www.ithome.com/1/047/681.htm" target="_blank" rel="noopener">女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励</a></li><li><a href="https://www.ithome.com/1/047/668.htm" target="_blank" rel="noopener">REDMI Note 18 Pro Max 体验：“小金刚”再临，续航表现强劲</a></li><li><a href="https://www.ithome.com/1/047/664.htm" target="_blank" rel="noopener">突破微软 Win11 27H2 UEFI 硬性要求，第三方工具已备好应对方案</a></li><li><a href="https://www.ithome.com/1/047/662.htm" target="_blank" rel="noopener">米哈游法务部：盗用公民个人信息刷号牟利，游戏“初始号”黑灰产被依法严惩</a></li><li><a href="https://www.ithome.com/1/047/659.htm" target="_blank" rel="noopener">F1 七冠王舒马赫旧藏：1994 款布加迪 EB110 SS 将在卢浮宫拍卖，估价 700~800 万欧元</a></li><li><a href="https://www.ithome.com/1/047/643.htm" target="_blank" rel="noopener">微软工程师回应“Rust 取代 C#”：属误读，非官方立场</a></li><li><a href="https://www.ithome.com/1/047/615.htm" target="_blank" rel="noopener">日本汽车零部件进口 5 年增 7 成，最大来源地中国产品翻倍</a></li><li><a href="https://www.ithome.com/1/047/610.htm" target="_blank" rel="noopener">进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员</a></li><li class="more">…还有 13 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>软件羊毛 <b>（22）</b></h4><ul><li><a href="https://jike.info/topic/60592/农行信用卡-多多支付-程支付内购惠-领券后单笔满500元返20元刷卡金" target="_blank" rel="noopener">农行信用卡「多多支付/程支付内购惠」：领券后单笔满500元返20元刷卡金</a></li><li><a href="https://jike.info/topic/60585/京东京喜0.1元购立白大师香氛洗衣粉35g-7袋-活动价" target="_blank" rel="noopener">京东京喜0.1元购立白大师香氛洗衣粉35g×7袋（活动价）</a></li><li><a href="https://jike.info/topic/60551/workbuddy-国际版-kimi-k3.2-flash-限时免扣积分" target="_blank" rel="noopener">WorkBuddy 国际版 Kimi K3.2 Flash 限时免扣积分</a></li><li><a href="https://t.me/erqing/45518" target="_blank" rel="noopener">🚦 领券中心-滑动进</a></li><li><a href="https://www.ithome.com/1/047/611.htm" target="_blank" rel="noopener">ONEXPLAYER 3 掌机《EVA》联名限量款亮相，初号机主题设计</a></li><li><a href="https://www.ithome.com/1/047/570.htm" target="_blank" rel="noopener">沃尔玛计划 2027 年初完成 Apple Pay、Google Pay 线上支付推广，包含山姆会员商店</a></li><li><a href="https://www.ithome.com/1/047/559.htm" target="_blank" rel="noopener">恋爱模拟恐怖游戏《米塔》官宣 2027 年 1 月 6 日登陆苹果 iOS 及安卓平台，Steam 好评率 97%</a></li><li><a href="https://t.me/zzzdm/435101" target="_blank" rel="noopener">海飞丝 香氛洗发水 450g</a></li><li><a href="https://t.me/zzzdm/435106" target="_blank" rel="noopener">鼎呱鲜 鲜冻银鲳鱼 东海舟山 500g×3袋</a></li><li><a href="https://t.me/zzzdm/435109" target="_blank" rel="noopener">沃隆 混合坚果仁 100g×4袋</a></li><li><a href="https://t.me/zzzdm/435114" target="_blank" rel="noopener">万新 9051 黑金超轻钛架框镜 1.60非球面树脂镜片（多款可选）</a></li><li><a href="https://t.me/zzzdm/435116" target="_blank" rel="noopener">智利 进口 3J级 车厘子 5斤(净重) 礼盒</a></li><li class="more">…还有 10 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>抽奖/概率性 <b>（19）</b></h4><ul><li><a href="https://jike.info/topic/60601/农行app中山-惠享香山-特邀专区-农情掌银爱心接力抽微信红包" target="_blank" rel="noopener">农行App中山「惠享香山」特邀专区：农情掌银爱心接力抽微信红包</a></li><li><a href="https://jike.info/topic/60593/京东app跨年明星等入口可随机弹无门槛红包-实测0.74-1.47元" target="_blank" rel="noopener">京东App跨年明星等入口可随机弹无门槛红包（实测0.74—1.47元）</a></li><li><a href="https://jike.info/topic/60591/交银理财公众号-冬夜许愿-平安赴约-抽2元微信立减金" target="_blank" rel="noopener">交银理财公众号「冬夜许愿，平安赴约」：抽2元微信立减金</a></li><li><a href="https://jike.info/topic/60584/工行app-瑞雪圣诞季-趣答题-选-c-有机会抽-666-工银i豆" target="_blank" rel="noopener">工行App「瑞雪圣诞季」趣答题：选 C 有机会抽 666 工银i豆</a></li><li><a href="https://jike.info/topic/60567/广东农行-掌银送金喜-邀约抽微信立减金-自测可中2元" target="_blank" rel="noopener">广东农行「掌银送金喜」邀约抽微信立减金，自测可中2元</a></li><li><a href="https://jike.info/topic/60566/厦门农行app话费充值随机立减3-30元-12月充值再赠5元话费抵用券" target="_blank" rel="noopener">厦门农行App话费充值随机立减3—30元，12月充值再赠5元话费抵用券</a></li><li><a href="https://jike.info/topic/60563/光大银行app金知了社区-冰雪大舞台-今日口令-瑞气融融伴朝夕-抽微信立减金" target="_blank" rel="noopener">光大银行App金知了社区「冰雪大舞台」：今日口令「瑞气融融伴朝夕」抽微信立减金</a></li><li><a href="https://jike.info/topic/60557/中国移动灵犀口令-平安果送福-12月24日限时抽至高9元话费券" target="_blank" rel="noopener">中国移动灵犀口令「平安果送福」：12月24日限时抽至高9元话费券</a></li><li><a href="https://jike.info/topic/60553/招商银行app-市场震荡配点债-抽现金红包-2个任务-0.1元固定或最高188元随机-大成基金主办" target="_blank" rel="noopener">招商银行App「市场震荡配点债」抽现金红包：2个任务，0.1元固定或最高188元随机（大成基金主办）</a></li><li><a href="https://www.nodeseek.com/post-1156690-1" target="_blank" rel="noopener">今天搬瓦工肯定不会有优惠套餐吧？</a></li><li><a href="https://www.nodeloc.com/t/124202" target="_blank" rel="noopener">【抽奖20台美国IP VPS OR 循环五折特权】CstoneCloud：圣诞特惠全场限时六折最低24起英国住宅/美国住宅/日本住宅双ISP解锁TK GPT Claude流媒体</a></li><li><a href="https://www.nodeloc.com/t/124194" target="_blank" rel="noopener">抽奖TG号 1个</a></li><li class="more">…还有 7 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>新闻 <b>（19）</b></h4><ul><li><a href="https://www.ithome.com/1/047/724.htm" target="_blank" rel="noopener">演唱会“内部票”“专业代抢”靠谱吗？微信 110 发布安全提醒</a></li><li><a href="https://www.ithome.com/1/047/661.htm" target="_blank" rel="noopener">新款 LG Gram Pro 17 笔记本发布：1.54kg 重，搭载英特尔 Ultra X9 378H</a></li><li><a href="https://www.ithome.com/1/047/660.htm" target="_blank" rel="noopener">七彩虹推出战斧 B850M-PLUS S WIFI7 V15 主板：强化供电，升级 M.2，提供快拆</a></li><li><a href="https://www.ithome.com/1/047/644.htm" target="_blank" rel="noopener">央行发布多用途预付卡新规：记名卡单张限额 5000 元，2027 年 6 月 1 日施行</a></li><li><a href="https://www.ithome.com/1/047/587.htm" target="_blank" rel="noopener">华硕发布 ROG 20 周年旗舰游戏主机：R9 9950X3D2 配 RTX 5090，全息风扇可显示自定义动画</a></li><li><a href="https://www.ithome.com/1/047/576.htm" target="_blank" rel="noopener">阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合</a></li><li><a href="https://www.ithome.com/1/047/567.htm" target="_blank" rel="noopener">开源视频编码器 SVT-AV2 v0.1 正式发布，支持 x86-64 和 ARM64</a></li><li><a href="https://www.ithome.com/1/047/560.htm" target="_blank" rel="noopener">Nuphy 推出《间谍过家家》阿尼亚主题 Kick75 三模矮轴机械键盘，699 元</a></li><li><a href="https://www.ithome.com/1/047/517.htm" target="_blank" rel="noopener">海康存储发布子品牌翊动，瞄准性价比存储器市场</a></li><li><a href="https://t.me/sliverkiss_blog/1144" target="_blank" rel="noopener">前面我说的变回环漏洞已经被人还原出来，并且做了 PoC</a></li><li><a href="https://t.me/linux_do_channel/617704" target="_blank" rel="noopener">@nullI 在 https://linux.do/t/topic/3430288/1 neon2即将发布 中发帖</a></li><li><a href="https://t.me/linux_do_channel/617706" target="_blank" rel="noopener">@HLiny 在 https://linux.do/t/topic/3430288/7 neon2即将发布 中发帖</a></li><li class="more">…还有 7 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>非科技·购物券 <b>（18）</b></h4><ul><li><a href="https://jike.info/topic/60602/绿联充电宝以旧换新-老用户返原订单50-优惠券至高补贴500元-其他品牌可领20元券" target="_blank" rel="noopener">绿联充电宝以旧换新：老用户返原订单50%优惠券至高补贴500元，其他品牌可领20元券</a></li><li><a href="https://jike.info/topic/60600/湖南电信话费领取至少5-1" target="_blank" rel="noopener">湖南电信话费领取至少5+1</a></li><li><a href="https://jike.info/topic/60599/江西地区电信口令红包及农业银行政府消费券" target="_blank" rel="noopener">江西地区电信口令红包及农业银行政府消费券</a></li><li><a href="https://jike.info/topic/60590/浦发借记卡-靠浦星期五-上海交通卡app云闪付充值满50立减10元" target="_blank" rel="noopener">浦发借记卡「靠浦星期五」：上海交通卡App云闪付充值满50立减10元</a></li><li><a href="https://jike.info/topic/60589/安徽工行-徽生活-小程序爱购88-8.8元购15元微信立减金" target="_blank" rel="noopener">安徽工行「徽生活」小程序爱购88：8.8元购15元微信立减金</a></li><li><a href="https://jike.info/topic/60555/12月24日中国移动灵犀口令是-平安果送福" target="_blank" rel="noopener">12月24日中国移动灵犀口令是：平安果送福</a></li><li><a href="https://t.me/erqing/45505" target="_blank" rel="noopener">🚦 20点手机眇殺</a></li><li><a href="https://t.me/erqing/45508" target="_blank" rel="noopener">🚦 重视一定要重视提前答完</a></li><li><a href="https://t.me/erqing/45514" target="_blank" rel="noopener">限江苏电信手机号</a></li><li><a href="https://t.me/erqing/45515" target="_blank" rel="noopener">🚦 29-10券</a></li><li><a href="https://www.ithome.com/1/047/616.htm" target="_blank" rel="noopener">低价网购 SIM 卡扫码后被骗 3 万元？山西警方破获一起诈骗案，5 人落网</a></li><li><a href="https://www.ithome.com/1/047/537.htm" target="_blank" rel="noopener">799 元：努比亚智能手表 WATCH GT Pro 上架预约，30 天长续航</a></li><li class="more">…还有 6 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>低分 <b>（15）</b></h4><ul><li><a href="https://t.me/erqing/45499" target="_blank" rel="noopener">🚦 跳小程序-顶部特圿</a></li><li><a href="https://linux.do/t/3428313" target="_blank" rel="noopener">【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒</a></li><li><a href="https://linux.do/t/3428241" target="_blank" rel="noopener">gemini 学生 日区无法购买</a></li><li><a href="https://linux.do/t/3428019" target="_blank" rel="noopener">撸Steam余额</a></li><li><a href="https://linux.do/t/3427027" target="_blank" rel="noopener">【皮皮智绘】公益站上线模型gemini-helium/gemini-4-hydrogen/gemini-3.1-flash-image</a></li><li><a href="https://lowendbox.com/blog/merry-christmas-from-lowendbox-6/" target="_blank" rel="noopener">Merry Christmas from LowEndBox!</a></li><li><a href="https://lowendbox.com/blog/emmanuel-manny-vivar-ceo-of-hostdime-arrested-in-florida-on-contempt-of-court-charges/" target="_blank" rel="noopener">Emmanuel “Manny” Vivar, CEO of HostDime, Arrested in Florida on Contempt of Court Charges</a></li><li><a href="https://lowendtalk.com/discussion/225400/vpslayer-net-new-services-hetzner-auctions-small-yearly-kvm-vps-restock" target="_blank" rel="noopener">vpslayer.net | New Services, Hetzner Auctions &amp; Small Yearly KVM VPS Restock</a></li><li><a href="https://lowendspirit.com/discussion/11877/lf-good-ovh-deals-in-france" target="_blank" rel="noopener">LF good ovh deals in France</a></li><li><a href="https://lowendspirit.com/discussion/11875/what-vps-monitoring-tools-do-you-use-to-catch-problems-before-users-notice" target="_blank" rel="noopener">What VPS Monitoring Tools Do You Use to Catch Problems Before Users Notice?</a></li><li><a href="https://lowendspirit.com/discussion/11871/new-host-from-turkey-what-would-make-you-vote-yes-on-a-provider-tag" target="_blank" rel="noopener">New host from Turkey: what would make you vote yes on a provider tag?</a></li><li><a href="https://lowendspirit.com/discussion/11873/drserver-dear-santa-i-039-ve-been-good-this-year-christmas-deals-2026" target="_blank" rel="noopener">🎅 [drServer] Dear Santa, I&#x27;ve Been Good This Year... | Christmas Deals 2026</a></li><li class="more">…还有 3 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>新闻源·标题无发放动作 <b>（15）</b></h4><ul><li><a href="https://www.ithome.com/1/047/735.htm" target="_blank" rel="noopener">AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic</a></li><li><a href="https://www.ithome.com/1/047/734.htm" target="_blank" rel="noopener">亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢</a></li><li><a href="https://www.ithome.com/1/047/733.htm" target="_blank" rel="noopener">税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单</a></li><li><a href="https://www.ithome.com/1/047/728.htm" target="_blank" rel="noopener">科学家研发自供电纱布：无需电池也能促进伤口愈合，小鼠伤口再上皮化时间由 14 天缩短至 8 天</a></li><li><a href="https://www.ithome.com/1/047/642.htm" target="_blank" rel="noopener">JSAUX 公布 Steam Machine 替换前板，可为 Steam Controller 磁吸充电</a></li><li><a href="https://www.ithome.com/1/047/633.htm" target="_blank" rel="noopener">AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符</a></li><li><a href="https://www.ithome.com/1/047/614.htm" target="_blank" rel="noopener">Prciz GMA-I 微动热插拔鼠标上市：nRF54L15 + PAW3955，509 元</a></li><li><a href="https://www.ithome.com/1/047/612.htm" target="_blank" rel="noopener">国家算力互联互通科研行业节点在成都启动建设，将实现科研算力资源跨区域、跨机构、跨架构高效互联</a></li><li><a href="https://www.ithome.com/1/047/572.htm" target="_blank" rel="noopener">经典游戏《雷电 DX》时隔多年重返家用主机：登陆任天堂 Switch 2 及索尼 PS5</a></li><li><a href="https://www.ithome.com/1/047/566.htm" target="_blank" rel="noopener">英特尔披露多项进展：内存分层成本最高降 39%</a></li><li><a href="https://www.ithome.com/1/047/551.htm" target="_blank" rel="noopener">小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购</a></li><li><a href="https://www.ithome.com/1/047/520.htm" target="_blank" rel="noopener">MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个</a></li><li class="more">…还有 3 条，完整清单见 data/2026-12-25.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>非科技·吃的 <b>（9）</b></h4><ul><li><a href="https://jike.info/topic/60588/中国移动app-我的通信我做主-集卡做任务兑视频会员-奶茶券和话费红包" target="_blank" rel="noopener">中国移动App「我的通信我做主」：集卡做任务兑视频会员、奶茶券和话费红包</a></li><li><a href="https://t.me/erqing/45501" target="_blank" rel="noopener">🚦 200-20黑五券</a></li><li><a href="https://t.me/erqing/45506" target="_blank" rel="noopener">🚦 20点抢4.9鸡蛋需预约过</a></li><li><a href="https://t.me/erqing/45507" target="_blank" rel="noopener">🚦 20点风味牛奶1亓</a></li><li><a href="https://t.me/zzzdm/435104" target="_blank" rel="noopener">特仑苏 有机纯牛奶200ml×24盒超市整箱优质蛋白营养</a></li><li><a href="https://t.me/zzzdm/435108" target="_blank" rel="noopener">湾仔码头 京葱猪肉大葱饺子 1200g 60只</a></li><li><a href="https://t.me/zzzdm/435112" target="_blank" rel="noopener">燕京啤酒 本生匠心系列 清爽拉格啤酒 500ml×12罐</a></li><li><a href="https://t.me/zzzdm/435115" target="_blank" rel="noopener">蒙牛 酸酸乳凤梨味乳味饮料 250ml×24盒</a></li><li><a href="https://linux.do/t/3427425" target="_blank" rel="noopener">薅羊毛，旺仔牛奶30周年活动送100w份牛奶</a></li></ul></div><div class="exc-g"><h4>交易帖 <b>（8）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1156695-1" target="_blank" rel="noopener">【出】40 出 WAWO HK-ipv6only-0.5G-18，27元/年，到期2027-10-24</a></li><li><a href="https://www.nodeseek.com/post-1156687-1" target="_blank" rel="noopener">65收taxi la v6only 6刀/年</a></li><li><a href="https://www.nodeseek.com/post-1156683-1" target="_blank" rel="noopener">88出OVH ks1b，有没有想摸的</a></li><li><a href="https://www.nodeseek.com/post-1156682-1" target="_blank" rel="noopener">6.7 出460U 币安内转</a></li><li><a href="https://www.nodeseek.com/post-1156681-1" target="_blank" rel="noopener">【收】RAKsmart 3.99 CN2 + 1.81/2.07 双ISP</a></li><li><a href="https://t.me/linux_do_channel/617705" target="_blank" rel="noopener">@olivame 在 https://linux.do/t/topic/3430297/1 L站出bug了？为啥最新是这样的 中发帖</a></li><li><a href="https://linux.do/t/3428228" target="_blank" rel="noopener">收到马斯克的Grok两周优惠邮件了</a></li><li><a href="https://www.v2ex.com/t/1267407" target="_blank" rel="noopener">gpt 找代充靠谱吗？</a></li></ul></div><div class="exc-g"><h4>已结束 <b>（5）</b></h4><ul><li><a href="https://jike.info/topic/60564/天天基金app-双蛋福利-活期宝右上角可领同业存单等基金申购红包" target="_blank" rel="noopener">天天基金App「双蛋福利」：活期宝右上角可领同业存单等基金申购红包</a></li><li><a href="https://www.nodeloc.com/t/124221" target="_blank" rel="noopener">(已领完)圣诞快乐！送50个muse号</a></li><li><a href="https://linux.do/t/3428316" target="_blank" rel="noopener">PTtime邀请*3,(已发完)</a></li><li><a href="https://linux.do/t/3427866" target="_blank" rel="noopener">[[无了]]分享20个outlook.jp邮箱</a></li><li><a href="https://www.nodeloc.com/t/124015" target="_blank" rel="noopener">白嫖 30000 积分 畅跑 Seedance 2.5！</a></li></ul></div><div class="exc-g"><h4>非科技·服饰美妆 <b>（5）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1156691-1" target="_blank" rel="noopener">今天是怎么了？你们怎么都带上了绿色的小帽子啊？</a></li><li><a href="https://www.ithome.com/1/047/569.htm" target="_blank" rel="noopener">雷鸟创新 CEO 李宏伟：有深圳同行通过公关公司到处找人，试图给雷鸟“扣帽子”</a></li><li><a href="https://t.me/zzzdm/435102" target="_blank" rel="noopener">斐乐 火星2 男女老爹鞋</a></li><li><a href="https://t.me/zzzdm/435105" target="_blank" rel="noopener">斐乐 火星5 女款老爹鞋</a></li><li><a href="https://t.me/zzzdm/435107" target="_blank" rel="noopener">雪中飞 御寒系列 男女款 加绒加厚连帽羽绒服 610+高蓬85%真鸭绒</a></li></ul></div><div class="exc-g"><h4>非科技·生活用品 <b>（4）</b></h4><ul><li><a href="https://jike.info/topic/60565/京东app特价频道可领满4.9减4优惠券-买4.9元档抽纸叠加小红包" target="_blank" rel="noopener">京东App特价频道可领满4.9减4优惠券，买4.9元档抽纸叠加小红包</a></li><li><a href="https://t.me/erqing/45510" target="_blank" rel="noopener">🚦 秒杀会场(直达第一个加购)</a></li><li><a href="https://t.me/erqing/45511" target="_blank" rel="noopener">🚦 京东这个链接还可以</a></li><li><a href="https://t.me/zzzdm/435103" target="_blank" rel="noopener">淘金币可用：露安适 亲肤系列拉拉裤 L28/XL24/XXL20/XXXL16片</a></li></ul></div><div class="exc-g"><h4>非科技·影音会员 <b>（3）</b></h4><ul><li><a href="https://www.ithome.com/1/047/665.htm" target="_blank" rel="noopener">HBO 新剧《哈利 · 波特与魔法石》开播：腾讯视频独家引进中国内地，第二季拍摄进度已过半</a></li><li><a href="https://linux.do/t/3428132" target="_blank" rel="noopener">腾讯视频福袋加观影券</a></li><li><a href="https://www.nodeloc.com/t/123908" target="_blank" rel="noopener">QQ音乐会员领取</a></li></ul></div><div class="exc-g"><h4>AI中转站 <b>（3）</b></h4><ul><li><a href="https://linux.do/t/3428280" target="_blank" rel="noopener">【富可敌国】A6API 中转站比价网｜同一个模型上万家摆一起比，价格、缓存、成功率自己挑｜注册+留言送 2000 万 token</a></li><li><a href="https://www.v2ex.com/t/1267442" target="_blank" rel="noopener">第一次订阅 Claude，根本用不完</a></li><li><a href="https://www.v2ex.com/t/1267479" target="_blank" rel="noopener">开发用中转站真的比用官方套餐便宜吗</a></li></ul></div><div class="exc-g"><h4>影视资源 <b>（2）</b></h4><ul><li><a href="https://www.nodeloc.com/t/124238" target="_blank" rel="noopener">梦响年代 천천히 강렬하게 (2026) [WEB-4K] [DV&amp;HDR] [内封多国字幕] [全22集]</a></li><li><a href="https://www.nodeloc.com/t/124234" target="_blank" rel="noopener">GROTESQQQUE -怪异- GROTESQQQUE -グロテスク- (2026) [1080P] [英日双语] [内封多国字幕]</a></li></ul></div><div class="exc-g"><h4>非科技·家电 <b>（2）</b></h4><ul><li><a href="https://t.me/erqing/45504" target="_blank" rel="noopener">大众点评app 我的 进生活家</a></li><li><a href="https://t.me/zzzdm/435118" target="_blank" rel="noopener">淘金币可用、今日必买：创维 85A4H 液晶电视 85英寸 4K</a></li></ul></div><div class="exc-g"><h4>非科技·购物帖 <b>（1）</b></h4><ul><li><a href="https://www.v2ex.com/t/1267604" target="_blank" rel="noopener">工作室接单｜ERP 系统中期检测以及运营方向</a></li></ul></div><div class="exc-g"><h4>梯子/机场 <b>（1）</b></h4><ul><li><a href="https://www.v2ex.com/t/1267632" target="_blank" rel="noopener">想问一下各位 V 友们，你们到目前为止看到过最高级的 UI 是什么样的？可以发截图，或者是链接。</a></li></ul></div>
+    <summary>已排除 324 条 · 点开核对是否误杀</summary>
+    <div class="exc-g"><h4>非科技·无科技特征 <b>（51）</b></h4><ul><li><a href="https://jike.info/topic/60571/京东app官方活动链接可弹0.9-1元无门槛红包" target="_blank" rel="noopener">京东App官方活动链接可弹0.9—1元无门槛红包</a></li><li><a href="https://jike.info/topic/60568/建行信用卡1元购立减金-需在建行生活app参与活动" target="_blank" rel="noopener">建行信用卡1元购立减金，需在建行生活APP参与活动</a></li><li><a href="https://www.nodeseek.com/post-1157645-1" target="_blank" rel="noopener">v.ps好像炸了</a></li><li><a href="https://www.nodeseek.com/post-1157641-1" target="_blank" rel="noopener">所以，是在维护吗</a></li><li><a href="https://www.nodeseek.com/post-1157629-1" target="_blank" rel="noopener">撬了个龟，已升级</a></li><li><a href="https://www.nodeseek.com/post-1157628-1" target="_blank" rel="noopener">浙江地区 mkcloud 广新iplc车找人 有人吗</a></li><li><a href="https://www.nodeloc.com/t/124287" target="_blank" rel="noopener">实在太好看了，不分享出来怕错过</a></li><li><a href="https://www.nodeloc.com/t/124051" target="_blank" rel="noopener">挺想看这个的（？</a></li><li><a href="https://www.nodeloc.com/t/124274" target="_blank" rel="noopener">Los mejores juegos en mi opinión.</a></li><li><a href="https://www.nodeloc.com/t/123927" target="_blank" rel="noopener">24 Interesting NodeLoc Features + Quote of the Day</a></li><li><a href="https://www.nodeloc.com/t/124267" target="_blank" rel="noopener">分享一下做的第一版的星球以及最终为什么能有不错的效果</a></li><li><a href="https://www.nodeloc.com/t/124247" target="_blank" rel="noopener">圣诞节，美到我窒息😍</a></li><li class="more">…还有 39 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>论坛闲聊·标题无发放动作 <b>（43）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1157647-1" target="_blank" rel="noopener">gpt给了体验一个月，怎么付款，没有能付款的信用卡</a></li><li><a href="https://www.nodeseek.com/post-1157644-1" target="_blank" rel="noopener">发现了三个不错的de域名</a></li><li><a href="https://www.nodeseek.com/post-1157643-1" target="_blank" rel="noopener">gpt明天还有重置？</a></li><li><a href="https://www.nodeseek.com/post-1157642-1" target="_blank" rel="noopener">我去dmit失联了</a></li><li><a href="https://www.nodeseek.com/post-1157638-1" target="_blank" rel="noopener">【人找车】30￥找个月抛的 GPT team</a></li><li><a href="https://www.nodeseek.com/post-1157637-1" target="_blank" rel="noopener">大妈 美西和JP还没升级完！</a></li><li><a href="https://www.nodeseek.com/post-1157633-1" target="_blank" rel="noopener">阿里云国际刚注册升级cdt就风控</a></li><li><a href="https://www.nodeseek.com/post-1157632-1" target="_blank" rel="noopener">ChatGPT Business 圣诞优惠-starryblue虚拟卡支付通过！</a></li><li><a href="https://www.nodeloc.com/t/124204" target="_blank" rel="noopener">中国公司性爱机器人训练影片曝出，不久的将来将实现鲍鱼自由~</a></li><li><a href="https://www.nodeloc.com/t/124133" target="_blank" rel="noopener">为了庆祝圣诞节，让我们快速创建一个拥有 310 亿代币的 Muse AI 账户！</a></li><li><a href="https://www.nodeloc.com/t/124289" target="_blank" rel="noopener">Muse音色设置分享</a></li><li><a href="https://www.nodeloc.com/t/124201" target="_blank" rel="noopener">我不行了，store里买的L站邀请码没法使用</a></li><li class="more">…还有 31 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>往期未选 <b>（34）</b><small> · 今日之前展示过、未发帖（最早沉到 2026-12-23）。今天的候选仍在榜上</small></h4><ul><li><a href="https://jike.info/topic/60603/京东金融app搜015646-部分账号有-50元机构福利-券-买5万元抵50元" target="_blank" rel="noopener">京东金融App搜015646：部分账号有「50元机构福利」券，买5万元抵50元</a></li><li><a href="https://www.nodeloc.com/t/124233" target="_blank" rel="noopener">别把 PSL 当作极客勋章：免费域名背后的运营责任</a></li><li><a href="https://www.nodeloc.com/t/123965" target="_blank" rel="noopener">DNSHE免费域名永久升级-互助回助帖</a></li><li><a href="https://www.nodeloc.com/t/123886" target="_blank" rel="noopener">DNSHE免费域名永久升级-互助回助</a></li><li><a href="https://www.nodeloc.com/t/123842" target="_blank" rel="noopener">DNSHE免费域名永久升级-互助</a></li><li><a href="https://www.nodeloc.com/t/123981" target="_blank" rel="noopener">DNSHE免费永久域名互帮互助</a></li><li><a href="https://www.nodeloc.com/t/123911" target="_blank" rel="noopener">RecoveryFox × WonderFox 圣诞限时免费送正版软件</a></li><li><a href="https://t.me/sliverkiss_blog/1142" target="_blank" rel="noopener">落笔的网页端和API全部免费开放，无需兑换码。注意，单账号API每分钟最多5次提交。</a></li><li><a href="https://t.me/sliverkiss_blog/1145" target="_blank" rel="noopener">workbuddy 提供 Kimi 3.2 Flash 模型免费试用，试用时长为 3 天。</a></li><li><a href="https://t.me/sliverkiss_blog/1146" target="_blank" rel="noopener">key ruo公益站开闸了，免费提供 GPT-6.3 Astra 模型API，不需要充值。算力资源有限，请大家合理使用。</a></li><li><a href="https://t.me/sliverkiss_blog/1147" target="_blank" rel="noopener">MegaSeek 每天免费使用 1 亿 Tokens，可以提供 DeepSeek V4.1 Flash 模型。</a></li><li><a href="https://t.me/sliverkiss_blog/1148" target="_blank" rel="noopener">Devin活动送$200 Cloud credit，有效期30天。可使用GPT-6.3 Astra和Claude Opus 5.6，需绑定付费ChatGPT账号</a></li><li class="more">…还有 22 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>讨论帖 <b>（32）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1157635-1" target="_blank" rel="noopener">Muse帮我买了个域名佬们看看怎么样？</a></li><li><a href="https://www.nodeloc.com/t/123779" target="_blank" rel="noopener">号外：Muse 云盘，你们都用起来了吗？</a></li><li><a href="https://www.nodeloc.com/t/124275" target="_blank" rel="noopener">求推荐性价比VPS</a></li><li><a href="https://t.me/linux_do_channel/618084" target="_blank" rel="noopener">@Minax 在 https://linux.do/t/topic/3431768/1 4.99刀的咕嘎Pro优惠 中发帖</a></li><li><a href="https://t.me/linux_do_channel/618085" target="_blank" rel="noopener">@isred 在 https://linux.do/t/topic/3431770/1 耽误了段时间，相亲结束 中发帖</a></li><li><a href="https://t.me/linux_do_channel/618086" target="_blank" rel="noopener">MaoShu 在 https://linux.do/t/topic/3431775/1 不懂就问，linuxdo邮箱质量很高吗？为什么到三级建议先申请个邮箱呢？</a></li><li><a href="https://t.me/linux_do_channel/618087" target="_blank" rel="noopener">凤凰山 (https://t.me/aizimuji @aizimuji) 在 https://linux.do/t/topic/3431780/1 终于, 7</a></li><li><a href="https://t.me/linux_do_channel/618088" target="_blank" rel="noopener">魔法师 (https://t.me/Constanline @Constanline) 在 https://linux.do/t/topic/3431781/1</a></li><li><a href="https://t.me/linux_do_channel/618089" target="_blank" rel="noopener">资深继续工程师 (https://t.me/RichardZSR @RichardZSR) 在 https://linux.do/t/topic/3431789</a></li><li><a href="https://t.me/linux_do_channel/618091" target="_blank" rel="noopener">qqy089 在 https://linux.do/t/topic/3431795/1 Workbuddy国际版账号反代被封还给解吗 中发帖</a></li><li><a href="https://t.me/linux_do_channel/618092" target="_blank" rel="noopener">心尘 (https://t.me/lianwusuoai @lianwusuoai) 在 https://linux.do/t/topic/3431850/1 </a></li><li><a href="https://t.me/linux_do_channel/618093" target="_blank" rel="noopener">aidi (https://t.me/mujiang @mujiang) 在 https://linux.do/t/topic/3431887/1 这臭鸡蛋果然</a></li><li class="more">…还有 20 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>非科技·科技资讯 <b>（27）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1157631-1" target="_blank" rel="noopener">做了个效果超棒的个人博客！</a></li><li><a href="https://www.nodeloc.com/t/124290" target="_blank" rel="noopener">AI圈修罗场曝光！付费蓝发御姐VS免费大黄鸭，看完终于明白男人的心了！</a></li><li><a href="https://www.nodeloc.com/t/124288" target="_blank" rel="noopener">【NB·Fox】 狐狸晨报 · 第 56 期：停火期满，夏日飘雪</a></li><li><a href="https://www.ithome.com/1/047/787.htm" target="_blank" rel="noopener">SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义</a></li><li><a href="https://www.ithome.com/1/047/786.htm" target="_blank" rel="noopener">支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务</a></li><li><a href="https://www.ithome.com/1/047/783.htm" target="_blank" rel="noopener">瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元</a></li><li><a href="https://www.ithome.com/1/047/782.htm" target="_blank" rel="noopener">微软回应：Win11 换掉 Win95 时代老组件，为何不能一个周末搞定</a></li><li><a href="https://www.ithome.com/1/047/776.htm" target="_blank" rel="noopener">“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼</a></li><li><a href="https://www.ithome.com/1/047/775.htm" target="_blank" rel="noopener">细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景</a></li><li><a href="https://www.ithome.com/1/047/773.htm" target="_blank" rel="noopener">IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...</a></li><li><a href="https://www.ithome.com/1/047/771.htm" target="_blank" rel="noopener">OpenAI AI 额度二次重置最迟北京时间明日 8 时落地</a></li><li><a href="https://www.ithome.com/1/047/767.htm" target="_blank" rel="noopener">马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型</a></li><li class="more">…还有 15 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>低分 <b>（21）</b></h4><ul><li><a href="https://www.nodeloc.com/t/124084" target="_blank" rel="noopener">DMIT送了一台 HKG.AS3.Pro.TINY 极致测试机</a></li><li><a href="https://t.me/erqing/45528" target="_blank" rel="noopener">🚦 0.01💰‼️猫砂2.4kg</a></li><li><a href="https://t.me/erqing/45540" target="_blank" rel="noopener">EPIC+1 限时1天</a></li><li><a href="https://linux.do/t/3431935" target="_blank" rel="noopener">Itch游戏喜➕N，圣诞大礼包来了</a></li><li><a href="https://linux.do/t/3431762" target="_blank" rel="noopener">GOG游戏喜加一</a></li><li><a href="https://linux.do/t/3431484" target="_blank" rel="noopener">【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 心情好了很多</a></li><li><a href="https://linux.do/t/3431470" target="_blank" rel="noopener">BUG？大陆驾照开bybit虚拟卡开到澳大利亚卡！</a></li><li><a href="https://linux.do/t/3431193" target="_blank" rel="noopener">【Epic喜加一 12/26】《死亡循环》</a></li><li><a href="https://linux.do/t/3430512" target="_blank" rel="noopener">zcode鸡蛋又来了，按照惯例应该是限量的，速度领</a></li><li><a href="https://linux.do/t/3430372" target="_blank" rel="noopener">ZCode 鸡蛋又来了</a></li><li><a href="https://linux.do/t/3430364" target="_blank" rel="noopener">上线领1亿智谱glm-5.4了</a></li><li><a href="https://linux.do/t/3430239" target="_blank" rel="noopener">腾讯活动参赛有机会领100亿token</a></li><li class="more">…还有 9 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>新闻源·标题无发放动作 <b>（20）</b></h4><ul><li><a href="https://www.ithome.com/1/047/785.htm" target="_blank" rel="noopener">用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%</a></li><li><a href="https://www.ithome.com/1/047/780.htm" target="_blank" rel="noopener">英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光</a></li><li><a href="https://www.ithome.com/1/047/778.htm" target="_blank" rel="noopener">独立开发者打造 Neushade 引擎，RTX 4070 跑出 60FPS 神经路径追踪</a></li><li><a href="https://www.ithome.com/1/047/770.htm" target="_blank" rel="noopener">每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”</a></li><li><a href="https://www.ithome.com/1/047/769.htm" target="_blank" rel="noopener">第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限</a></li><li><a href="https://www.ithome.com/1/047/768.htm" target="_blank" rel="noopener">粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道</a></li><li><a href="https://www.ithome.com/1/047/766.htm" target="_blank" rel="noopener">Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展</a></li><li><a href="https://www.ithome.com/1/047/761.htm" target="_blank" rel="noopener">七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”</a></li><li><a href="https://www.ithome.com/1/047/756.htm" target="_blank" rel="noopener">全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”</a></li><li><a href="https://www.ithome.com/1/047/614.htm" target="_blank" rel="noopener">Prciz GMA-I 微动热插拔鼠标上市：nRF54L15 + PAW3955，369 元</a></li><li><a href="https://www.ithome.com/1/047/745.htm" target="_blank" rel="noopener">Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单</a></li><li><a href="https://www.ithome.com/1/047/741.htm" target="_blank" rel="noopener">沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”</a></li><li class="more">…还有 8 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>抽奖/概率性 <b>（19）</b></h4><ul><li><a href="https://jike.info/topic/60612/南网在线app-宠粉狂欢周-50积分抽一次-有机会中2.8元支付宝电费红包" target="_blank" rel="noopener">南网在线App「宠粉狂欢周」：50积分抽一次，有机会中2.8元支付宝电费红包</a></li><li><a href="https://jike.info/topic/60604/中国电信app-砸金蛋-领话费-江苏电信用户抽5元或10元话费" target="_blank" rel="noopener">中国电信App「砸金蛋 领话费」：江苏电信用户抽5元或10元话费</a></li><li><a href="https://jike.info/topic/60601/农行app中山-惠享香山-特邀专区-农情掌银爱心接力抽微信红包" target="_blank" rel="noopener">农行App中山「惠享香山」特邀专区：农情掌银爱心接力抽微信红包</a></li><li><a href="https://jike.info/topic/60593/京东app跨年明星等入口可随机弹无门槛红包-实测0.74-1.47元" target="_blank" rel="noopener">京东App跨年明星等入口可随机弹无门槛红包（实测0.74—1.47元）</a></li><li><a href="https://jike.info/topic/60591/交银理财公众号-冬夜许愿-平安赴约-抽2元微信立减金" target="_blank" rel="noopener">交银理财公众号「冬夜许愿，平安赴约」：抽2元微信立减金</a></li><li><a href="https://jike.info/topic/60584/工行app-瑞雪圣诞季-趣答题-选-c-有机会抽-666-工银i豆" target="_blank" rel="noopener">工行App「瑞雪圣诞季」趣答题：选 C 有机会抽 666 工银i豆</a></li><li><a href="https://jike.info/topic/60567/广东农行-掌银送金喜-邀约抽微信立减金-自测可中2元" target="_blank" rel="noopener">广东农行「掌银送金喜」邀约抽微信立减金，自测可中2元</a></li><li><a href="https://jike.info/topic/60566/厦门农行app话费充值随机立减3-30元-12月充值再赠5元话费抵用券" target="_blank" rel="noopener">厦门农行App话费充值随机立减3—30元，12月充值再赠5元话费抵用券</a></li><li><a href="https://jike.info/topic/60563/光大银行app金知了社区-冰雪大舞台-今日口令-瑞气融融伴朝夕-抽微信立减金" target="_blank" rel="noopener">光大银行App金知了社区「冰雪大舞台」：今日口令「瑞气融融伴朝夕」抽微信立减金</a></li><li><a href="https://www.nodeseek.com/post-1157639-1" target="_blank" rel="noopener">『抽奖』又到周未了，那就抽个奖吧🎁</a></li><li><a href="https://www.nodeloc.com/t/124197" target="_blank" rel="noopener">圣诞快乐！我们将随机赠送一个拥有 10 亿至 40 亿代币的 Muse AI 账号。</a></li><li><a href="https://www.nodeloc.com/t/124194" target="_blank" rel="noopener">抽奖TG号 1个</a></li><li class="more">…还有 7 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>软件羊毛 <b>（18）</b></h4><ul><li><a href="https://jike.info/topic/60592/农行信用卡-多多支付-程支付内购惠-领券后单笔满500元返20元刷卡金" target="_blank" rel="noopener">农行信用卡「多多支付/程支付内购惠」：领券后单笔满500元返20元刷卡金</a></li><li><a href="https://jike.info/topic/60585/京东京喜0.1元购立白大师香氛洗衣粉35g-7袋-活动价" target="_blank" rel="noopener">京东京喜0.1元购立白大师香氛洗衣粉35g×7袋（活动价）</a></li><li><a href="https://t.me/erqing/45531" target="_blank" rel="noopener">🚦 200-20惊喜紅包</a></li><li><a href="https://www.ithome.com/1/047/772.htm" target="_blank" rel="noopener">潜伏一年多未被发现：Linux 定时任务工具 Anacron 曝出后门，Ubuntu 26.10 桌面版等中招</a></li><li><a href="https://t.me/zzzdm/436351" target="_blank" rel="noopener">浪鲸 TS17系列 淋浴花洒套装 全铜水路 四功能出水款 包安装/拆旧</a></li><li><a href="https://t.me/zzzdm/436355" target="_blank" rel="noopener">进口智利车厘子樱桃礼盒 5斤(净重) 带箱6斤 2J 28-30mm</a></li><li><a href="https://linux.do/t/3431660" target="_blank" rel="noopener">喜加一｜EPIC 限免（12.26）:「死亡循环」</a></li><li><a href="https://linux.do/t/3430551" target="_blank" rel="noopener">【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖</a></li><li><a href="https://www.landian.news/archives/156714.html" target="_blank" rel="noopener">虚拟组网工具ZeroTier遭到黑客攻击泄露密钥 用户需立即重建网络并设置MFA</a></li><li><a href="https://www.landian.news/archives/156558.html" target="_blank" rel="noopener">这年头连树莓派都可以安装黑苹果：运行macOS且已支持大多数功能</a></li><li><a href="https://www.landian.news/archives/156556.html" target="_blank" rel="noopener">集邦咨询预测消费级内存价格有望在2027年底下降 固态硬盘价格下降或许会更快</a></li><li><a href="https://www.landian.news/archives/156555.html" target="_blank" rel="noopener">Cloudflare测试自主WAF(防火墙)：利用AI分析连续请求 发现隐藏的攻击活动</a></li><li class="more">…还有 6 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>非科技·购物券 <b>（17）</b></h4><ul><li><a href="https://jike.info/topic/60610/齐鲁银行-逢6有约-逢双六-支付宝绑齐鲁卡支付满200减16" target="_blank" rel="noopener">齐鲁银行「逢6有约」逢双六：支付宝绑齐鲁卡支付满200减16</a></li><li><a href="https://jike.info/topic/60609/中国银行白金信用卡-消费达标赠礼-11月消费3笔满199元-可领30元麦当劳等代金券" target="_blank" rel="noopener">中国银行白金信用卡「消费达标赠礼」：11月消费3笔满199元，可领30元麦当劳等代金券</a></li><li><a href="https://jike.info/topic/60605/京东金融app搜-一起跨年-可领1.11元白条无门槛支付券" target="_blank" rel="noopener">京东金融App搜「一起跨年」：可领1.11元白条无门槛支付券</a></li><li><a href="https://jike.info/topic/60602/绿联充电宝以旧换新-老用户返原订单50-优惠券至高补贴500元-其他品牌可领20元券" target="_blank" rel="noopener">绿联充电宝以旧换新：老用户返原订单50%优惠券至高补贴500元，其他品牌可领20元券</a></li><li><a href="https://jike.info/topic/60600/湖南电信话费领取至少5-1" target="_blank" rel="noopener">湖南电信话费领取至少5+1</a></li><li><a href="https://jike.info/topic/60599/江西地区电信口令红包及农业银行政府消费券" target="_blank" rel="noopener">江西地区电信口令红包及农业银行政府消费券</a></li><li><a href="https://jike.info/topic/60590/浦发借记卡-靠浦星期五-上海交通卡app云闪付充值满50立减10元" target="_blank" rel="noopener">浦发借记卡「靠浦星期五」：上海交通卡App云闪付充值满50立减10元</a></li><li><a href="https://jike.info/topic/60589/安徽工行-徽生活-小程序爱购88-8.8元购15元微信立减金" target="_blank" rel="noopener">安徽工行「徽生活」小程序爱购88：8.8元购15元微信立减金</a></li><li><a href="https://www.nodeseek.com/post-1157646-1" target="_blank" rel="noopener">DMIT 圣诞活动：宕机！</a></li><li><a href="https://www.nodeloc.com/t/124252" target="_blank" rel="noopener">最近IDC市场越来越差了</a></li><li><a href="https://t.me/erqing/45526" target="_blank" rel="noopener">🚦 快‼调料hāo🐑毛🈴集🚗</a></li><li><a href="https://t.me/erqing/45534" target="_blank" rel="noopener">🚦 超市抽兔単</a></li><li class="more">…还有 5 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>新闻 <b>（16）</b></h4><ul><li><a href="https://www.ithome.com/1/047/777.htm" target="_blank" rel="noopener">开发者为《GTA 6》非官方 PC 项目推出 Faster Startup 模组，可将游戏启动时间缩短约 68%</a></li><li><a href="https://www.ithome.com/1/047/774.htm" target="_blank" rel="noopener">研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口</a></li><li><a href="https://www.ithome.com/1/047/762.htm" target="_blank" rel="noopener">AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</a></li><li><a href="https://www.ithome.com/1/047/755.htm" target="_blank" rel="noopener">三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒</a></li><li><a href="https://www.ithome.com/1/047/749.htm" target="_blank" rel="noopener">Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能</a></li><li><a href="https://www.ithome.com/1/047/744.htm" target="_blank" rel="noopener">北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭</a></li><li><a href="https://www.ithome.com/1/047/743.htm" target="_blank" rel="noopener">阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计</a></li><li><a href="https://www.ithome.com/1/047/739.htm" target="_blank" rel="noopener">京东宣布上线行业首个 Computer Use 语音支付，用户开口说句话就能完成支付</a></li><li><a href="https://www.ithome.com/1/047/724.htm" target="_blank" rel="noopener">演唱会“内部票”“专业代抢”靠谱吗？微信 110 发布安全提醒</a></li><li><a href="https://t.me/sliverkiss_blog/1144" target="_blank" rel="noopener">前面我说的变回环漏洞已经被人还原出来，并且做了 PoC</a></li><li><a href="https://www.landian.news/archives/156713.html" target="_blank" rel="noopener">Proxmox VE发布安全更新修复高危漏洞 虚拟机可突破隔离控制宿主机节点</a></li><li><a href="https://www.landian.news/archives/156561.html" target="_blank" rel="noopener">表达态度：蚂蚁集团旗下AI团队发布的新模型采用MITNC许可证 禁止A社使用</a></li><li class="more">…还有 4 条，完整清单见 data/2026-12-26.json 的 excluded 段</li></ul></div><div class="exc-g"><h4>非科技·吃的 <b>（5）</b></h4><ul><li><a href="https://jike.info/topic/60588/中国移动app-我的通信我做主-集卡做任务兑视频会员-奶茶券和话费红包" target="_blank" rel="noopener">中国移动App「我的通信我做主」：集卡做任务兑视频会员、奶茶券和话费红包</a></li><li><a href="https://t.me/erqing/45525" target="_blank" rel="noopener">🚦 22点抢4.9鸡蛋需预约过</a></li><li><a href="https://t.me/erqing/45527" target="_blank" rel="noopener">饿了么外卖内部优惠券，点外卖先领取！🍜</a></li><li><a href="https://t.me/zzzdm/436348" target="_blank" rel="noopener">伊利 金典纯牛奶 250ml×16盒 3.6g乳蛋白 礼盒装</a></li><li><a href="https://t.me/zzzdm/436352" target="_blank" rel="noopener">佳农 智利进口 2J金标特级 车厘子 5斤礼盒装</a></li></ul></div><div class="exc-g"><h4>交易帖 <b>（5）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1157640-1" target="_blank" rel="noopener">+300收dmit AS3 Eb pocket</a></li><li><a href="https://www.nodeseek.com/post-1157636-1" target="_blank" rel="noopener">溢价150 [收]. LAX.AS3.EB.TINY 或LAX.AS3.EB.Pocket</a></li><li><a href="https://www.ithome.com/1/047/764.htm" target="_blank" rel="noopener">Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩</a></li><li><a href="https://t.me/linux_do_channel/618090" target="_blank" rel="noopener">null (@3zs) 在 https://linux.do/t/topic/3431793/1 dmit维护出问题了 中发帖</a></li><li><a href="https://www.v2ex.com/t/1267407" target="_blank" rel="noopener">gpt 找代充靠谱吗？</a></li></ul></div><div class="exc-g"><h4>已结束 <b>（4）</b></h4><ul><li><a href="https://jike.info/topic/60564/天天基金app-双蛋福利-活期宝右上角可领同业存单等基金申购红包" target="_blank" rel="noopener">天天基金App「双蛋福利」：活期宝右上角可领同业存单等基金申购红包</a></li><li><a href="https://t.me/erqing/45542" target="_blank" rel="noopener">9点/14点/18点 工hang补</a></li><li><a href="https://linux.do/t/3431223" target="_blank" rel="noopener">EPIC喜+1 | 假日特卖第10款免费领取《死亡循环》【仅24小时】【截止至12月27日0点】</a></li><li><a href="https://www.nodeloc.com/t/124015" target="_blank" rel="noopener">白嫖 30000 积分 畅跑 Seedance 2.5！</a></li></ul></div><div class="exc-g"><h4>AI中转站 <b>（3）</b></h4><ul><li><a href="https://www.v2ex.com/t/1267722" target="_blank" rel="noopener">现在有些中转是真不老实啊</a></li><li><a href="https://www.v2ex.com/t/1267442" target="_blank" rel="noopener">第一次订阅 Claude，根本用不完</a></li><li><a href="https://www.v2ex.com/t/1267479" target="_blank" rel="noopener">开发用中转站真的比用官方套餐便宜吗</a></li></ul></div><div class="exc-g"><h4>非科技·生活用品 <b>（2）</b></h4><ul><li><a href="https://jike.info/topic/60565/京东app特价频道可领满4.9减4优惠券-买4.9元档抽纸叠加小红包" target="_blank" rel="noopener">京东App特价频道可领满4.9减4优惠券，买4.9元档抽纸叠加小红包</a></li><li><a href="https://t.me/zzzdm/436345" target="_blank" rel="noopener">Orijen 渴望 进口六种鱼成猫粮 5.4kg</a></li></ul></div><div class="exc-g"><h4>非科技·购物帖 <b>（2）</b></h4><ul><li><a href="https://www.nodeseek.com/post-1157630-1" target="_blank" rel="noopener">VPS补货雷达：DMIT、搬瓦工、RackNerd、GreenCloud 低价套餐库存监控，免费订阅</a></li><li><a href="https://www.v2ex.com/t/1267604" target="_blank" rel="noopener">工作室接单｜ERP 系统中期检测以及运营方向</a></li></ul></div><div class="exc-g"><h4>非科技·服饰美妆 <b>（2）</b></h4><ul><li><a href="https://t.me/erqing/45530" target="_blank" rel="noopener">Chuu 附近有门店的可以看看</a></li><li><a href="https://t.me/zzzdm/436349" target="_blank" rel="noopener">柯诗曼 女士半高领针织衫内搭打底衫</a></li></ul></div><div class="exc-g"><h4>梯子/机场 <b>（1）</b></h4><ul><li><a href="https://www.nodeloc.com/t/124110" target="_blank" rel="noopener">圣诞快乐 - 所有人都可免费使用 HTTP 代理</a></li></ul></div><div class="exc-g"><h4>非科技·家电 <b>（1）</b></h4><ul><li><a href="https://t.me/zzzdm/436350" target="_blank" rel="noopener">格兰仕 家用双旋钮易洁内腔微波炉 700W</a></li></ul></div><div class="exc-g"><h4>非科技·影音会员 <b>（1）</b></h4><ul><li><a href="https://www.nodeloc.com/t/123908" target="_blank" rel="noopener">QQ音乐会员领取</a></li></ul></div>
   </details>
 
   <footer class="footer">
     来源：如有乐享、即刻·实时羊毛、V2EX free、爱吾线报、爱吾ii、NodeSeek、NodeLoc、NodeLoc福利、V2EX deals、挖站否、TG·二庆薅羊毛、IT之家、TG·SaKurako线报、TG·真正值得买、TG·Sliverkiss、TG·LINUX DO、linux.do 福利、蓝点网、V2EX 技术、VPS侦探、LowEndBox、LowEndTalk 报价、LowEndSpirit、NodeLoc白嫖<br>
     只聚合公开信息，不保证福利仍有效；请自行甄别，勿泄露账号与人脸等敏感信息。<br>
-    本期生成于 2026-12-25 21:00:37（每日 9/15/21 点各更新一次，以页面时间为准）。
+    本期生成于 2026-12-26 09:00:30（每日 9/15/21 点各更新一次，以页面时间为准）。
   </footer>
 </div>
 <button class="fab" id="fab" type="button" title="返回顶部" aria-label="返回顶部" hidden>↑</button>
